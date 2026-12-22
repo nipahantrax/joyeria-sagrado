@@ -8,8 +8,8 @@
    ============================================================================ */
 const CONFIG = {
   // Número oficial de WhatsApp en Bolivia (sin '+' ni espacios)
-  WHATSAPP_NUMBER: '59163965648',
-  WHATSAPP_DISPLAY: '+591 639 65648',
+  WHATSAPP_NUMBER: '59163950164',
+  WHATSAPP_DISPLAY: '+591 639 50164',
 
   // Proyecto Supabase de Joyería Sagrado (pendiente de vincular al nuevo proyecto)
   SUPABASE_URL: '',
