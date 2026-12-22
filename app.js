@@ -1,5 +1,5 @@
 /**
- * BRILLA MÁS JOYERÍA — Catálogo de Promesas, Parejas, Graduaciones y Regalos
+ * JOYERÍA SAGRADO — Alta Joyería en Plata Ley 950 y Oro 18K
  * Conectado a Supabase (public.productos + Auth + Storage) con respaldo local.
  */
 
@@ -29,212 +29,212 @@ const supabaseClient =
     : null;
 
 /* ============================================================================
-   2. CATÁLOGO REAL BRILLA MÁS (17 piezas únicas · Sin precios)
+   2. CATÁLOGO BASE JOYERÍA SAGRADO (Plata Ley 950 & Oro 18K · Sin precios públicos)
    ============================================================================ */
 const FALLBACK_PRODUCTS = [
   {
-    id: 'BM-01',
+    id: 'JS-01',
     nombre: 'Anillo Rubí Banda Trenzada',
     categoria: 'Promesa & Solitarios',
     tipo: 'Anillos',
     coleccion: 'Promesa & Solitarios',
-    material: 'Plata Ley 925 · Gema rojo rubí y micro-pavé',
+    material: 'Plata Ley 950 · Gema rojo rubí y micro-pavé (disponible a pedido en Oro 18K)',
     descripcion:
-      'Solitario redondo rojo rubí abrazado por brazos trenzados con delicados destellos. Disponible para consulta de talla por WhatsApp.',
+      'Solitario redondo rojo rubí abrazado por brazos trenzados con delicados destellos en Plata 950. Disponible también bajo pedido en Oro 18K.',
     imagen_url: 'assets/catalogo/anillo-01-rubi-trenzada.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-02',
+    id: 'JS-02',
     nombre: 'Anillo Corazón Zafiro Trenzado',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Gema corazón azul zafiro y pavé',
+    material: 'Plata Ley 950 · Gema corazón azul zafiro y pavé',
     descripcion:
-      'Elegante anillo de promesa con piedra corte corazón en azul zafiro profundo y banda trenzada con brillantes laterales.',
+      'Elegante anillo de promesa con piedra corte corazón en azul zafiro profundo y banda trenzada en Plata Ley 950.',
     imagen_url: 'assets/catalogo/anillo-02-zafiro-corazon.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-03',
+    id: 'JS-03',
     nombre: 'Anillo Rubí Corona Chevron',
     categoria: 'Promesa & Solitarios',
     tipo: 'Anillos',
     coleccion: 'Promesa & Solitarios',
-    material: 'Plata Ley 925 · Gema rojo rubí y aro en V pavé',
+    material: 'Plata Ley 950 · Gema rojo rubí y aro en V pavé',
     descripcion:
-      'Diseño sofisticado con gema central roja realzada por un aro en V cubierto de destellos luminosos.',
+      'Diseño sofisticado en Plata 950 con gema central roja realzada por un aro en V cubierto de destellos luminosos.',
     imagen_url: 'assets/catalogo/anillo-03-rubi-chevron.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-04',
+    id: 'JS-04',
     nombre: 'Anillo Zafiro Real Oval Trilogía',
     categoria: 'Gema de Color',
     tipo: 'Anillos',
     coleccion: 'Gemas de Color',
-    material: 'Plata Ley 925 · Gema oval azul zafiro y 2 circones',
+    material: 'Plata Ley 950 · Gema oval azul zafiro y 2 circones',
     descripcion:
-      'Tres piedras que representan pasado, presente y futuro: zafiro oval central escoltado por dos circones brillantes.',
+      'Tres piedras que representan pasado, presente y futuro: zafiro oval central escoltado por dos circones brillantes en Plata 950.',
     imagen_url: 'assets/catalogo/anillo-04-zafiro-oval.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-05',
+    id: 'JS-05',
     nombre: 'Anillo Aguamarina Trilogía',
     categoria: 'Gema de Color',
     tipo: 'Anillos',
     coleccion: 'Gemas de Color',
-    material: 'Plata Ley 925 · Gema celeste aguamarina y laterales',
+    material: 'Plata Ley 950 · Gema celeste aguamarina y laterales',
     descripcion:
       'Luminoso anillo en tono celeste cristalino con delicados puntos de luz a cada lado. Ideal para promesa o graduación.',
     imagen_url: 'assets/catalogo/anillo-05-aguamarina-trio.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-06',
+    id: 'JS-06',
     nombre: 'Anillo Corazón Amatista Hoja',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Corazón violeta amatista y ala pavé',
+    material: 'Plata Ley 950 · Corazón violeta amatista y ala pavé',
     descripcion:
-      'Diseño asimétrico y romántico con corazón amatista acompañado por una delicada hoja/ala con engaste pavé.',
+      'Diseño asimétrico y romántico en Plata 950 con corazón amatista acompañado por una delicada hoja con engaste pavé.',
     imagen_url: 'assets/catalogo/anillo-06-amatista-hoja.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-07',
+    id: 'JS-07',
     nombre: 'Anillo Onda de Cristales',
     categoria: 'Clásicos & Cristal',
     tipo: 'Anillos',
     coleccion: 'Clásicos & Cristal',
-    material: 'Plata Ley 925 · 6 circones talla brillante',
+    material: 'Plata Ley 950 · 6 circones talla brillante (opción Oro 18K)',
     descripcion:
       'Media alianza fluida en forma de ola con seis gemas cristalinas; delicada para lucir sola o combinada con tu solitario.',
     imagen_url: 'assets/catalogo/anillo-07-onda-cristales.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-08',
-    nombre: 'Anillo Solitario Rosa Suave',
+    id: 'JS-08',
+    nombre: 'Anillo Solitario Rosa Sagrado',
     categoria: 'Promesa & Solitarios',
     tipo: 'Anillos',
     coleccion: 'Promesa & Solitarios',
-    material: 'Plata Ley 925 · Gema rosa palo y banda micro-pavé',
+    material: 'Plata Ley 950 · Gema rosa suave y banda micro-pavé',
     descripcion:
-      'Solitario redondo en el tono insignia rosa suave de Brilla Más, con brazos divididos de brillo sutil.',
+      'Solitario redondo en el tono rosa insignia de Joyería Sagrado, forjado en Plata Ley 950 con brazos divididos de brillo sutil.',
     imagen_url: 'assets/catalogo/anillo-08-rosa-solitario.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-09',
+    id: 'JS-09',
     nombre: 'Anillo Corazón Rosa Trenzado',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Corazón rosa y circones laterales',
+    material: 'Plata Ley 950 · Corazón rosa y circones laterales',
     descripcion:
-      'Tierno anillo corte corazón en tono rosa luminoso con aro entrelazado en infinitos laterales.',
+      'Tierno anillo corte corazón en tono rosa luminoso sobre Plata Ley 950 con aro entrelazado en infinitos laterales.',
     imagen_url: 'assets/catalogo/anillo-09-rosa-corazon.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-10',
+    id: 'JS-10',
     nombre: 'Solitario Cristal Clásico',
     categoria: 'Clásicos & Cristal',
     tipo: 'Anillos',
     coleccion: 'Clásicos & Cristal',
-    material: 'Plata Ley 925 · Circón brillante en 4 garras',
+    material: 'Plata Ley 950 u Oro 18K · Circón brillante en 4 garras',
     descripcion:
-      'El clásico atemporal de promesa en acabado pulido espejo y piedra central cristalina de gran destello.',
+      'El clásico atemporal de promesa o compromiso en acabado pulido espejo y piedra central cristalina. Disponible en Plata 950 y a pedido en Oro 18K.',
     imagen_url: 'assets/catalogo/anillo-10-solitario-luz.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-11',
+    id: 'JS-11',
     nombre: 'Anillo Esmeralda Pera Chevron',
     categoria: 'Gema de Color',
     tipo: 'Anillos',
     coleccion: 'Gemas de Color',
-    material: 'Plata Ley 925 · Gema verde esmeralda corte pera',
+    material: 'Plata Ley 950 · Gema verde esmeralda corte pera',
     descripcion:
-      'Sofisticado corte lágrima en verde esmeralda profundo enmarcado por doble hombro y aro en V con circones.',
+      'Sofisticado corte lágrima en verde esmeralda profundo enmarcado por doble hombro y aro en V con circones en Plata 950.',
     imagen_url: 'assets/catalogo/anillo-11-esmeralda-pera.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-12',
+    id: 'JS-12',
     nombre: 'Anillo Corazón Amatista Clásico',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Corazón amatista y tríos laterales',
+    material: 'Plata Ley 950 · Corazón amatista y tríos laterales',
     descripcion:
-      'Gema corte corazón en tono violeta amatista acompañada por dos pequeños puntos de luz y silueta estilizada.',
+      'Gema corte corazón en tono violeta amatista acompañada por dos pequeños puntos de luz sobre banda estilizada de Plata 950.',
     imagen_url: 'assets/catalogo/anillo-12-amatista-corazon.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-13',
+    id: 'JS-13',
     nombre: 'Anillo Corazón Rosa Infinito',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Corazón rosa y símbolo infinito',
+    material: 'Plata Ley 950 · Corazón rosa y símbolo infinito',
     descripcion:
-      'Símbolo de promesa eterna: corazón rosa suave unido a un delicado lazo infinito frontal con destellos laterales.',
+      'Símbolo de promesa eterna en Plata 950: corazón rosa suave unido a un delicado lazo infinito frontal con destellos laterales.',
     imagen_url: 'assets/catalogo/anillo-13-rosa-infinito.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-14',
+    id: 'JS-14',
     nombre: 'Anillo Lila Pera Trilogía',
     categoria: 'Gema de Color',
     tipo: 'Anillos',
     coleccion: 'Gemas de Color',
-    material: 'Plata Ley 925 · Gema lila corte lágrima y laterales',
+    material: 'Plata Ley 950 · Gema lila corte lágrima y laterales',
     descripcion:
-      'Tono lavanda translúcido de corte pera con dos delicadas piedras cristalinas que iluminan el perfil.',
+      'Tono lavanda translúcido de corte pera con dos delicadas piedras cristalinas que iluminan el perfil en Plata 950.',
     imagen_url: 'assets/catalogo/anillo-14-lila-pera.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-15',
+    id: 'JS-15',
     nombre: 'Anillo Rubí Lazo Infinito',
     categoria: 'Promesa & Solitarios',
     tipo: 'Anillos',
     coleccion: 'Promesa & Solitarios',
-    material: 'Plata Ley 925 · Gema rubí y brazos infinitos',
+    material: 'Plata Ley 950 · Gema rubí y brazos infinitos',
     descripcion:
-      'Piedra central rojo rubí abrazada por dos lazos infinitos pulidos en plata brillante. Perfecto para aniversarios y promesas.',
+      'Piedra central rojo rubí abrazada por dos lazos infinitos pulidos en Plata Ley 950. Perfecto para aniversarios y promesas.',
     imagen_url: 'assets/catalogo/anillo-15-rubi-infinito.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-16',
+    id: 'JS-16',
     nombre: 'Anillo Corazón Granate Pavé',
     categoria: 'Corazón',
     tipo: 'Anillos',
     coleccion: 'Corte Corazón',
-    material: 'Plata Ley 925 · Corazón rojo granate y banda pavé',
+    material: 'Plata Ley 950 · Corazón rojo granate y banda pavé',
     descripcion:
-      'Intenso corazón rojo granate sobre banda delgada con hilera de micro-circones para un brillo inolvidable.',
+      'Intenso corazón rojo granate sobre banda delgada de Plata 950 con hilera de micro-circones para un brillo inolvidable.',
     imagen_url: 'assets/catalogo/anillo-16-granate-corazon.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
   {
-    id: 'BM-17',
+    id: 'JS-17',
     nombre: 'Anillo Solitario Amatista Pavé',
     categoria: 'Promesa & Solitarios',
     tipo: 'Anillos',
     coleccion: 'Promesa & Solitarios',
-    material: 'Plata Ley 925 · Gema amatista redonda y banda pavé',
+    material: 'Plata Ley 950 · Gema amatista redonda y banda pavé',
     descripcion:
-      'Solitario violeta amatista montado en cesta clásica sobre banda con engaste pavé continuo.',
+      'Solitario violeta amatista montado en cesta clásica de Plata 950 sobre banda con engaste pavé continuo.',
     imagen_url: 'assets/catalogo/anillo-17-amatista-clasico.jpg',
-    disponible: 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: 'Disponible · Estuche de presentación + tarjeta dedicada',
   },
 ];
 
@@ -248,7 +248,7 @@ const STORAGE_KEYS = {
   RENAMED_CATEGORIES: 'sagrado_renamed_categories',
 };
 
-// Taxonomía completa de joyería fina para Brilla Más (incluye las 4 colecciones base + catálogo comercial completo)
+// Taxonomía completa de joyería fina para Joyería Sagrado (Plata 950 & Oro 18K)
 function slugifyCategory(name) {
   return String(name || '')
     .normalize('NFD')
@@ -665,15 +665,15 @@ function isAuthorizedAdmin(session) {
 
 function normalizeProductRow(row, idx = 0) {
   return {
-    id: row.id || `BM-${idx + 1}`,
-    nombre: row.nombre || 'Pieza Brilla Más',
+    id: row.id || `JS-${idx + 1}`,
+    nombre: row.nombre || 'Pieza Joyería Sagrado',
     categoria: row.categoria || 'Promesa & Solitarios',
     tipo: row.tipo || 'Anillos',
-    coleccion: row.coleccion || row.categoria || 'Brilla Más',
-    material: row.material || 'Plata Ley 925',
+    coleccion: row.coleccion || row.categoria || 'Joyería Sagrado',
+    material: row.material || 'Plata Ley 950',
     descripcion: row.descripcion || '',
     imagen_url: row.imagen_url || FALLBACK_PRODUCTS[0].imagen_url,
-    disponible: row.disponible || 'Disponible · Estuche champagne + tarjeta dedicada',
+    disponible: row.disponible || 'Disponible · Estuche de presentación + tarjeta dedicada',
     isCustom: Boolean(row.is_custom),
     orden: typeof row.orden === 'number' ? row.orden : 100,
     created_at: row.created_at || '',
@@ -1001,8 +1001,8 @@ function renderCatalog() {
     }
     if (emptyWaBtn) {
       const msg = activeLabel
-        ? `Hola Brilla Más, me interesa consultar disponibilidad o encargar una pieza de la categoría "${activeLabel}".`
-        : `Hola Brilla Más, estoy buscando una joya${query ? ` ("${query}")` : ''}. ¿Qué opciones tienen disponibles?`;
+        ? `Hola Joyería Sagrado, me interesa consultar disponibilidad o encargar una pieza en Plata 950 u Oro 18K de la categoría "${activeLabel}".`
+        : `Hola Joyería Sagrado, estoy buscando una joya${query ? ` ("${query}")` : ''}. ¿Qué opciones tienen disponibles?`;
       emptyWaBtn.href = buildWhatsAppUrl(msg);
     }
 
@@ -1022,7 +1022,7 @@ function renderCatalog() {
       return `
       <article class="product-card" data-product-id="${safeId}" tabindex="0" role="button" aria-label="Ver detalles de ${safeName}">
         <div class="product-media">
-          <img src="${safeImg}" alt="${safeName}" loading="lazy" onerror="this.onerror=null;this.src='assets/packaging-brilla-mas.jpg';" />
+          <img src="${safeImg}" alt="${safeName}" loading="lazy" onerror="this.onerror=null;this.src='assets/packaging-sagrado.jpg';" />
           <span class="product-badge">${safeCol}</span>
           ${
             state.isAdmin
@@ -1065,8 +1065,9 @@ function refreshModalWhatsAppLink() {
   const occasion = occasionSelect ? occasionSelect.value : 'Promesa / Regalo';
 
   const waMessage = [
-    `Hola Brilla Más, me interesa consultar disponibilidad y detalle de esta pieza:`,
+    `Hola Joyería Sagrado, me interesa consultar disponibilidad y detalle de esta pieza:`,
     `• Pieza: ${product.nombre}`,
+    `• Material: ${product.material}`,
     `• Ocasión para tarjeta: ${occasion}`,
     `• Código: ${product.id}`,
   ].join('\n');
@@ -1198,8 +1199,8 @@ function updateBagUI(animateBadge) {
 
   if (state.bag.length === 0) {
     container.innerHTML =
-      '<p class="bag-empty">Tu selección está vacía. Toca cualquier anillo del catálogo para añadirlo y consultar disponibilidad por WhatsApp.</p>';
-    waBtn.href = buildWhatsAppUrl('Hola Brilla Más, quisiera recibir asesoría para elegir un anillo.');
+      '<p class="bag-empty">Tu selección está vacía. Toca cualquier pieza del catálogo para añadirla y consultar disponibilidad en Plata 950 u Oro 18K por WhatsApp.</p>';
+    waBtn.href = buildWhatsAppUrl('Hola Joyería Sagrado, quisiera recibir asesoría para elegir una joya.');
     return;
   }
 
@@ -1226,7 +1227,7 @@ function updateBagUI(animateBadge) {
     (i) => `• ${i.nombre} (${i.id}) ×${i.qty}`
   );
   const summaryMsg = [
-    'Hola Brilla Más, deseo consultar disponibilidad, tallas y cotización de estas piezas:',
+    'Hola Joyería Sagrado, deseo consultar disponibilidad, tallas y cotización de estas piezas:',
     ...lines,
   ].join('\n');
 
@@ -1546,7 +1547,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.getElementById('currentYear').textContent = new Date().getFullYear();
   document.getElementById('footerWaLink').href = buildWhatsAppUrl(
-    'Hola Brilla Más, quisiera encontrar la pieza perfecta.'
+    'Hola Joyería Sagrado, quisiera encontrar la pieza perfecta en Plata 950 u Oro 18K.'
   );
 
   updateAdminUI();
@@ -1702,7 +1703,7 @@ document.addEventListener('DOMContentLoaded', () => {
       if (!desc) return;
 
       const lines = [
-        'Hola Brilla Más, envío esta solicitud para *Joyas a Medida y Taller / Arreglos*:',
+        'Hola Joyería Sagrado, envío esta solicitud para *Joyas a Medida y Taller / Arreglos*:',
         `• Servicio: ${service}`,
         `• Tipo de pieza: ${piece}`,
         `• Material deseado o actual: ${material}`,
@@ -2221,11 +2222,11 @@ document.addEventListener('DOMContentLoaded', () => {
     uploadForm.reset();
     clearPendingImage();
     setUploadPreview('');
-    if (uploadModalEyebrow) uploadModalEyebrow.textContent = 'Catálogo Brilla Más';
+    if (uploadModalEyebrow) uploadModalEyebrow.textContent = 'Catálogo Joyería Sagrado';
     if (uploadModalTitle) uploadModalTitle.textContent = 'Añadir Nueva Pieza';
     if (uploadSubmitSpan) uploadSubmitSpan.textContent = 'Publicar en el catálogo';
     const dispInput = document.getElementById('uploadDisponible');
-    if (dispInput) dispInput.value = 'Disponible · Estuche champagne + tarjeta dedicada';
+    if (dispInput) dispInput.value = 'Disponible · Estuche de presentación + tarjeta dedicada';
     renderUploadCategoryOptions();
     if (inlineNewCatBox) inlineNewCatBox.hidden = true;
     uploadModal.hidden = false;
@@ -2442,13 +2443,13 @@ document.addEventListener('DOMContentLoaded', () => {
     const nombre = document.getElementById('uploadName').value.trim();
     const tipo = document.getElementById('uploadTipo')?.value || 'Anillos';
     const categoria = document.getElementById('uploadCategory').value;
-    const material = document.getElementById('uploadMaterial').value.trim() || 'Plata Ley 925';
+    const material = document.getElementById('uploadMaterial').value.trim() || 'Plata Ley 950';
     const disponible =
       document.getElementById('uploadDisponible')?.value.trim() ||
-      'Disponible · Estuche champagne + tarjeta dedicada';
+      'Disponible · Estuche de presentación + tarjeta dedicada';
     const descripcion =
       document.getElementById('uploadDesc').value.trim() ||
-      'Pieza real de Brilla Más, incluye estuche champagne y tarjeta de dedicatoria.';
+      'Pieza real de Joyería Sagrado en Plata 950 u Oro 18K, incluye estuche de presentación y tarjeta dedicada.';
     const manualUrl = uploadUrlInput.value.trim();
 
     if (!nombre) return;
@@ -2458,7 +2459,7 @@ document.addEventListener('DOMContentLoaded', () => {
       return;
     }
 
-    const targetId = isEditing ? editingProductId : `BM-C${Date.now().toString(36).toUpperCase()}`;
+    const targetId = isEditing ? editingProductId : `JS-C${Date.now().toString(36).toUpperCase()}`;
     let uploadedStoragePath = null;
     let finalImageUrl = isEditing
       ? manualUrl || editingOriginalImageUrl || FALLBACK_PRODUCTS[0].imagen_url
@@ -2645,7 +2646,7 @@ document.addEventListener('DOMContentLoaded', () => {
     const val = document.getElementById('newsletterInput').value.trim();
     if (!val) return;
     const url = buildWhatsAppUrl(
-      `Hola Brilla Más, mi contacto es ${val} y me gustaría recibir ayuda para elegir una joya.`
+      `Hola Joyería Sagrado, mi contacto es ${val} y me gustaría recibir asesoría en Plata 950 u Oro 18K.`
     );
     e.target.reset();
     window.open(url, '_blank', 'noopener');
