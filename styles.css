@@ -1,31 +1,33 @@
 /* ==========================================================================
-   JOYERÍA SAGRADO — Identidad Rosa, Negro Obsidiana y Plateado 950
+   JOYERÍA SAGRADO — Alta Joyería: Rosa Couture, Negro Ónix & Plata 950
    Paleta Oficial inspirada en el sello JS:
-   Perla Fría (#FAF7F8) · Blanco Puro (#FFFFFF) · Rosa Sagrado (#E5929C)
-   Rosa Profundo (#B85A6A) · Plateado 950 (#C5CBD6 / #8C94A2) · Negro (#141416)
+   Seda Rosa-Perla (#FCF3F5) · Blanco Perla (#FFFDFE) · Rosa Couture (#E896A1)
+   Rosa Terciopelo (#C86272 / #A64455) · Plata 950 (#D8DCE4) · Ónix (#151116)
    ========================================================================== */
 
 :root {
-  --bg-ivory: #FAF7F8;
-  --bg-pure: #FFFFFF;
-  --bg-champagne: #F3D7DC;
-  --bg-champagne-soft: #F9ECEF;
-  --sand: #C5CBD6;
-  --silver-bright: #E6E9EF;
-  --silver-mid: #AEB6C3;
-  --silver-deep: #68707D;
-  --rose-brand: #E5929C;
-  --rose-soft: #E5929C;
-  --rose-tint: #FCEFF2;
-  --noir: #141416;
-  --noir-soft: #26262C;
-  --gold-warm: #C46877;
-  --gold-deep: #9E4757;
-  --text-main: #141416;
-  --text-muted: #5C606B;
-  --border-subtle: rgba(20, 20, 22, 0.09);
-  --border-silver: rgba(164, 173, 188, 0.48);
-  --border-gold: rgba(196, 104, 119, 0.34);
+  --bg-ivory: #FCF3F5;
+  --bg-pure: #FFFDFE;
+  --bg-champagne: #F3CDD5;
+  --bg-champagne-soft: #F9E3E8;
+  --sand: #D5C8CE;
+  --silver-bright: #ECEEF3;
+  --silver-mid: #C2BAC0;
+  --silver-deep: #736870;
+  --rose-brand: #E896A1;
+  --rose-soft: #E896A1;
+  --rose-tint: #FDF0F3;
+  --rose-gradient: linear-gradient(135deg, #D97383 0%, #B24B5C 100%);
+  --onyx-gradient: linear-gradient(145deg, #161217 0%, #261E27 100%);
+  --noir: #151116;
+  --noir-soft: #282029;
+  --gold-warm: #C45B6C;
+  --gold-deep: #9E3F50;
+  --text-main: #171318;
+  --text-muted: #655860;
+  --border-subtle: rgba(23, 19, 24, 0.08);
+  --border-silver: rgba(196, 172, 182, 0.46);
+  --border-gold: rgba(206, 108, 124, 0.38);
 
   --font-serif: 'Cormorant Garamond', Georgia, serif;
   --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
@@ -126,7 +128,7 @@ button {
 }
 
 /* ==========================================================================
-   HEADER LUMINOSO BLANCO PERLA / BORDE PLATEADO 950
+   HEADER LUMINOSO SEDA ROSA / FILETE PLATINO 950
    ========================================================================== */
 .site-header {
   position: fixed;
@@ -134,16 +136,26 @@ button {
   left: 0;
   right: 0;
   z-index: 900;
-  background: rgba(255, 255, 255, 0.86);
-  backdrop-filter: blur(16px);
-  -webkit-backdrop-filter: blur(16px);
-  border-bottom: 1px solid rgba(168, 176, 190, 0.32);
+  background: rgba(255, 250, 251, 0.88);
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border-bottom: 1px solid rgba(208, 168, 179, 0.38);
   transition: background-color 220ms ease, box-shadow 220ms ease;
 }
 
+.site-header::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 2.5px;
+  background: linear-gradient(90deg, #151116 0%, #E896A1 28%, #E4E7EE 50%, #E896A1 72%, #151116 100%);
+}
+
 .site-header.is-scrolled {
-  background: rgba(255, 255, 255, 0.97);
-  box-shadow: 0 8px 28px rgba(20, 20, 24, 0.07);
+  background: rgba(255, 251, 252, 0.96);
+  box-shadow: 0 10px 30px rgba(96, 38, 52, 0.08);
 }
 
 .header-inner {
@@ -266,8 +278,9 @@ button {
   height: 17px;
   padding-inline: 4px;
   border-radius: 999px;
-  background: var(--noir);
+  background: var(--rose-gradient);
   color: #FFFFFF;
+  box-shadow: 0 3px 8px rgba(178, 75, 92, 0.35);
   font-size: 0.64rem;
   font-weight: 600;
   display: inline-flex;
@@ -359,7 +372,10 @@ button {
   max-height: 940px;
   padding-top: 70px;
   overflow: hidden;
-  background: radial-gradient(circle at 14% 20%, #FFFFFF 0%, var(--bg-ivory) 58%, #F4E2E6 100%);
+  background:
+    radial-gradient(circle at 78% 45%, rgba(232, 150, 161, 0.42) 0%, rgba(247, 214, 222, 0.58) 38%, rgba(252, 243, 245, 0) 70%),
+    radial-gradient(circle at 12% 18%, #FFFFFF 0%, rgba(255, 255, 255, 0) 52%),
+    linear-gradient(135deg, #FFFDFE 0%, #FCF0F3 52%, #F4D3DC 100%);
   color: var(--text-main);
   display: flex;
   align-items: center;
@@ -387,11 +403,11 @@ button {
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  padding: 0.42rem 0.95rem;
+  padding: 0.44rem 1rem;
   border-radius: 999px;
-  background: var(--noir);
-  border: 1px solid rgba(197, 203, 214, 0.55);
-  box-shadow: 0 8px 20px rgba(20, 20, 24, 0.12);
+  background: var(--onyx-gradient);
+  border: 1px solid rgba(232, 150, 161, 0.55);
+  box-shadow: 0 10px 24px rgba(102, 40, 54, 0.16);
   font-size: 0.78rem;
   font-weight: 600;
   color: #FFFFFF;
@@ -479,7 +495,8 @@ button {
 
 .hero-ind.is-active {
   color: #FFFFFF;
-  background: var(--noir);
+  background: var(--rose-gradient);
+  box-shadow: 0 4px 12px rgba(178, 75, 92, 0.28);
 }
 
 .ind-line {
@@ -505,21 +522,22 @@ button {
   width: 40px;
   height: 40px;
   border-radius: 50%;
-  border: 1px solid var(--border-silver);
-  background: var(--bg-pure);
-  box-shadow: 0 6px 18px rgba(20, 20, 24, 0.08);
+  border: 1px solid rgba(232, 150, 161, 0.55);
+  background: var(--onyx-gradient);
+  color: var(--rose-brand);
+  box-shadow: 0 8px 20px rgba(96, 38, 52, 0.16);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  transition: transform 180ms var(--ease-out), background-color 200ms ease, color 200ms ease, border-color 200ms ease;
+  transition: transform 180ms var(--ease-out), background 200ms ease, color 200ms ease, border-color 200ms ease;
   animation: heroArrowFloat 2.2s var(--ease-editorial) infinite;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .hero-scroll-arrow:hover .scroll-arrow-circle {
-    background: var(--noir);
-    border-color: var(--noir);
-    color: var(--rose-brand);
+    background: var(--rose-gradient);
+    border-color: transparent;
+    color: #FFFFFF;
   }
 }
 
@@ -544,8 +562,10 @@ button {
   border-radius: 28px;
   overflow: hidden;
   background: var(--bg-champagne-soft);
-  border: 1.5px solid var(--border-silver);
-  box-shadow: 0 28px 60px rgba(20, 20, 26, 0.14);
+  border: 2px solid rgba(255, 255, 255, 0.88);
+  box-shadow:
+    0 0 0 1px rgba(208, 122, 137, 0.36),
+    0 28px 64px rgba(104, 40, 54, 0.2);
 }
 
 .hero-photo-slide {
@@ -620,13 +640,15 @@ button {
 }
 
 /* ==========================================================================
-   FRANJA DE LAS 3 LÍNEAS DE MARCA (Acceso directo por ocasión)
+   FRANJA DE ESPECIALIDADES (Bandeja de Terciopelo Ónix, Rosa & Plata 950)
    ========================================================================== */
 .pillars-ribbon {
-  background: var(--bg-pure);
-  border-top: 1px solid var(--border-silver);
-  border-bottom: 1px solid var(--border-silver);
-  padding-block: 1.5rem;
+  background:
+    radial-gradient(circle at 50% 0%, rgba(232, 150, 161, 0.16) 0%, transparent 65%),
+    linear-gradient(135deg, #141015 0%, #211922 50%, #141015 100%);
+  border-top: 1px solid rgba(232, 150, 161, 0.38);
+  border-bottom: 1px solid rgba(232, 150, 161, 0.38);
+  padding-block: 1.65rem;
 }
 
 .pillars-ribbon-grid {
@@ -640,19 +662,20 @@ button {
   display: flex;
   align-items: flex-start;
   gap: 0.85rem;
-  padding: 1rem 1.15rem;
-  border-radius: 14px;
-  background: var(--bg-ivory);
-  border: 1px solid var(--border-silver);
+  padding: 1.05rem 1.15rem;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.055);
+  border: 1px solid rgba(232, 150, 161, 0.28);
+  backdrop-filter: blur(8px);
   transition: transform 180ms var(--ease-out), border-color 200ms ease, background-color 200ms ease, box-shadow 200ms ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .occasion-card:hover {
     border-color: var(--rose-brand);
-    background: var(--rose-tint);
-    transform: translateY(-2px);
-    box-shadow: 0 10px 24px rgba(20, 20, 26, 0.06);
+    background: rgba(232, 150, 161, 0.13);
+    transform: translateY(-3px);
+    box-shadow: 0 14px 30px rgba(0, 0, 0, 0.28);
   }
 }
 
@@ -661,32 +684,32 @@ button {
 }
 
 .occasion-star {
-  width: 32px;
-  height: 32px;
+  width: 34px;
+  height: 34px;
   border-radius: 50%;
-  background: var(--noir);
-  color: var(--rose-brand);
-  font-size: 0.88rem;
+  background: linear-gradient(135deg, rgba(232, 150, 161, 0.24), rgba(196, 91, 108, 0.38));
+  color: #F7B4BE;
+  font-size: 0.9rem;
   display: inline-flex;
   align-items: center;
   justify-content: center;
   flex-shrink: 0;
   margin-top: 0.1rem;
-  border: 1px solid rgba(197, 203, 214, 0.45);
+  border: 1px solid rgba(232, 150, 161, 0.55);
 }
 
 .occasion-card h3 {
   font-family: var(--font-serif);
-  font-size: 1.3rem;
+  font-size: 1.32rem;
   font-weight: 600;
   line-height: 1.15;
-  color: var(--text-main);
-  margin-bottom: 0.2rem;
+  color: #FFFFFF;
+  margin-bottom: 0.22rem;
 }
 
 .occasion-card p {
   font-size: 0.82rem;
-  color: var(--text-muted);
+  color: rgba(242, 226, 231, 0.76);
   line-height: 1.38;
 }
 
@@ -696,7 +719,7 @@ button {
 .showcase-scroll-track {
   position: relative;
   height: 340svh;
-  background: linear-gradient(180deg, var(--bg-ivory) 0%, #F1DCE1 50%, var(--bg-ivory) 100%);
+  background: linear-gradient(180deg, var(--bg-ivory) 0%, #F2CAD3 50%, var(--bg-ivory) 100%);
 }
 
 .showcase {
@@ -716,12 +739,12 @@ button {
   width: min(96%, 1180px);
   height: min(calc(100dvh - 96px), 710px);
   background: var(--bg-pure);
-  border: 1.5px solid var(--border-silver);
+  border: 1.5px solid rgba(212, 148, 160, 0.45);
   border-radius: 24px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
-  box-shadow: 0 28px 65px rgba(20, 20, 26, 0.12);
+  box-shadow: 0 30px 70px rgba(102, 38, 52, 0.16);
 }
 
 /* Topbar del Lookbook */
@@ -872,8 +895,9 @@ button {
 }
 
 .sc-dot.is-active {
-  background: var(--noir);
+  background: var(--rose-gradient);
   color: #FFFFFF;
+  box-shadow: 0 3px 10px rgba(178, 75, 92, 0.3);
 }
 
 .sc-dot:active {
@@ -992,8 +1016,8 @@ button {
 }
 
 .sc-intent-card {
-  background: linear-gradient(135deg, #FCEEF1 0%, #ECC2CA 100%);
-  border: 1px solid rgba(196, 104, 119, 0.38);
+  background: linear-gradient(135deg, #F6CDD5 0%, #E798A3 100%);
+  border: 1px solid rgba(188, 86, 102, 0.38);
   border-radius: 18px;
   padding: 1.1rem 1.2rem;
   display: flex;
@@ -1366,15 +1390,17 @@ button {
 }
 
 .btn-wa-direct {
-  background: var(--noir);
+  background: var(--onyx-gradient);
   color: #FFFFFF;
-  border: 1px solid var(--noir);
+  border: 1px solid rgba(232, 150, 161, 0.5);
+  box-shadow: 0 8px 20px rgba(23, 19, 24, 0.14);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .btn-wa-direct:hover {
-    background: var(--gold-deep);
-    border-color: var(--gold-deep);
+    background: var(--rose-gradient);
+    border-color: transparent;
+    box-shadow: 0 10px 24px rgba(178, 75, 92, 0.3);
   }
 }
 
@@ -1429,9 +1455,10 @@ button {
 }
 
 .filter-pill.is-active {
-  background: var(--noir);
-  border-color: var(--noir);
+  background: var(--rose-gradient);
+  border-color: transparent;
   color: #FFFFFF;
+  box-shadow: 0 6px 16px rgba(178, 75, 92, 0.26);
 }
 
 .catalog-search-wrap {
@@ -1464,20 +1491,21 @@ button {
 
 .product-card {
   background: var(--bg-pure);
-  border: 1px solid var(--border-silver);
+  border: 1px solid rgba(208, 174, 184, 0.48);
   border-radius: 16px;
   overflow: hidden;
   display: flex;
   flex-direction: column;
   cursor: pointer;
+  box-shadow: 0 6px 20px rgba(112, 46, 60, 0.05);
   transition: transform 240ms var(--ease-out), box-shadow 240ms ease, border-color 200ms ease;
 }
 
 @media (hover: hover) and (pointer: fine) {
   .product-card:hover {
-    transform: translateY(-4px);
+    transform: translateY(-5px);
     border-color: var(--rose-brand);
-    box-shadow: 0 16px 36px rgba(20, 20, 26, 0.09);
+    box-shadow: 0 18px 40px rgba(132, 52, 68, 0.14);
   }
   .product-card:hover .product-media img {
     transform: scale(1.05);
@@ -1751,9 +1779,9 @@ button {
    TALLER & JOYERÍA A MEDIDA, ARREGLOS Y MEJORAS
    ========================================================================== */
 .bespoke-section {
-  background: linear-gradient(180deg, var(--bg-ivory) 0%, var(--bg-champagne-soft) 100%);
-  border-top: 1px solid var(--border-silver);
-  border-bottom: 1px solid var(--border-silver);
+  background: linear-gradient(145deg, #FFFDFE 0%, #F9E3E8 55%, #F2CDD6 100%);
+  border-top: 1px solid rgba(210, 156, 168, 0.42);
+  border-bottom: 1px solid rgba(210, 156, 168, 0.42);
 }
 
 .bespoke-grid {
@@ -2278,12 +2306,13 @@ button {
   width: 38px;
   height: 38px;
   border-radius: 50%;
-  background: var(--bg-champagne-soft);
-  border: 1px solid var(--border-gold);
+  background: var(--rose-gradient);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 6px 14px rgba(178, 75, 92, 0.25);
   font-family: var(--font-serif);
   font-size: 1.15rem;
   font-weight: 600;
-  color: var(--gold-deep);
+  color: #FFFFFF;
   display: inline-flex;
   align-items: center;
   justify-content: center;
@@ -2305,9 +2334,12 @@ button {
    HISTORIAS REALES Y COMPROMISO (Negro Obsidiana · Plateado 950 · Rosa Sagrado)
    ========================================================================== */
 .stories-showcase {
-  background: linear-gradient(150deg, #121215 0%, #1E1D23 100%);
-  border-top: 1px solid rgba(197, 203, 214, 0.28);
-  border-bottom: 1px solid rgba(197, 203, 214, 0.28);
+  background:
+    radial-gradient(circle at 82% 20%, rgba(232, 150, 161, 0.22) 0%, transparent 52%),
+    radial-gradient(circle at 12% 85%, rgba(196, 91, 108, 0.16) 0%, transparent 48%),
+    linear-gradient(150deg, #130F14 0%, #211923 100%);
+  border-top: 1px solid rgba(232, 150, 161, 0.35);
+  border-bottom: 1px solid rgba(232, 150, 161, 0.35);
   color: #FFFFFF;
 }
 
@@ -2434,13 +2466,13 @@ button {
 }
 
 /* ==========================================================================
-   FRANJA DE BENEFICIOS & FOOTER
+   FRANJA DE BENEFICIOS (Rosa Sagrado & Ónix) Y FOOTER
    ========================================================================== */
 .benefits-strip {
-  background: var(--bg-pure);
-  border-top: 1px solid var(--border-silver);
-  border-bottom: 1px solid var(--border-silver);
-  padding-block: 1.5rem;
+  background: linear-gradient(90deg, #E28F9B 0%, #F0ABB5 50%, #E28F9B 100%);
+  border-top: 1.5px solid rgba(255, 255, 255, 0.65);
+  border-bottom: 1px solid rgba(166, 68, 85, 0.35);
+  padding-block: 1.45rem;
 }
 
 .benefits-grid {
@@ -2454,19 +2486,27 @@ button {
 .benefit-item {
   display: inline-flex;
   align-items: center;
-  gap: 0.6rem;
-  font-size: 0.86rem;
-  font-weight: 500;
-  color: var(--text-main);
+  gap: 0.65rem;
+  font-size: 0.87rem;
+  font-weight: 600;
+  color: #151116;
 }
 
 .benefit-star {
-  color: var(--gold-warm);
-  font-size: 0.95rem;
+  width: 26px;
+  height: 26px;
+  border-radius: 50%;
+  background: #151116;
+  color: #F4B2BC;
+  font-size: 0.8rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
 }
 
 .site-footer {
-  background: var(--bg-ivory);
+  background: linear-gradient(180deg, #FBF0F3 0%, #F3DCE2 100%);
   padding-top: 4.25rem;
   padding-bottom: 5rem;
 }
@@ -2805,19 +2845,21 @@ button {
   gap: 0.5rem;
   width: 100%;
   padding: 0.92rem 1.25rem;
-  background: var(--noir);
+  background: var(--onyx-gradient);
   color: #FFFFFF;
-  border: 1px solid rgba(197, 203, 214, 0.35);
+  border: 1px solid rgba(232, 150, 161, 0.52);
+  box-shadow: 0 10px 24px rgba(23, 19, 24, 0.16);
   font-size: 0.84rem;
   font-weight: 600;
   border-radius: 999px;
-  transition: background-color 180ms ease, border-color 180ms ease, transform 150ms var(--ease-out);
+  transition: background 200ms ease, border-color 200ms ease, box-shadow 200ms ease, transform 150ms var(--ease-out);
 }
 
 @media (hover: hover) and (pointer: fine) {
   .btn-primary:hover {
-    background: var(--gold-deep);
-    border-color: var(--gold-deep);
+    background: var(--rose-gradient);
+    border-color: transparent;
+    box-shadow: 0 12px 28px rgba(178, 75, 92, 0.32);
   }
 }
 
