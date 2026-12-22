@@ -1,0 +1,1090 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Brilla Más — Joyería | Anillos de Promesa, Graduaciones y Regalos</title>
+  <meta name="description" content="Brilla Más Joyería: anillos de promesa, compromiso, matrimonio, promoción, collares, cadenas, dijes, pulseras, aretes, sets y taller a medida en Bolivia." />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon-brilla-mas.svg" />
+
+  <!-- Tipografías editoriales: Cormorant Garamond + Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <link rel="stylesheet" href="styles.css?v=20261219e" />
+</head>
+<body>
+  <!-- =====================================================================
+       HEADER LUMINOSO MARFIL / CHAMPAGNE
+       ===================================================================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+      <a href="#inicio" class="brand-link" aria-label="Brilla Más Joyería - Inicio">
+        <img src="assets/logo-brilla-mas.svg" alt="Brilla Más Joyería" class="header-logo-svg" width="142" height="52" />
+      </a>
+
+      <nav class="main-nav" aria-label="Navegación principal">
+        <a href="#colecciones" class="nav-link">Universos</a>
+        <a href="#catalogo" class="nav-link">Catálogo</a>
+        <a href="#taller" class="nav-link">Taller &amp; A medida</a>
+        <a href="#empaque" class="nav-link">Empaque &amp; Regalo</a>
+        <a href="#proceso" class="nav-link">Cómo comprar</a>
+        <a href="#contacto" class="nav-link">Contacto</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Buscar joyas">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="11" cy="11" r="7.5" />
+            <path d="m20 20-3.8-3.8" />
+          </svg>
+        </button>
+
+        <button type="button" class="icon-btn bag-btn" id="openBagBtn" aria-label="Abrir bolsa de consulta">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M6 7h12l1 13H5L6 7Z" />
+            <path d="M9 7a3 3 0 0 1 6 0" />
+          </svg>
+          <span class="bag-count" id="bagCount" aria-live="polite">0</span>
+        </button>
+
+        <button type="button" class="icon-btn mobile-menu-btn" id="mobileMenuBtn" aria-label="Abrir menú" aria-expanded="false">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round">
+            <path d="M4 7h16M4 12h16M4 17h16" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Menú Móvil -->
+    <div class="mobile-drawer" id="mobileDrawer" hidden>
+      <nav class="mobile-nav" aria-label="Navegación móvil">
+        <a href="#colecciones" class="mobile-nav-link">Universos Brilla Más</a>
+        <a href="#catalogo" class="mobile-nav-link">Catálogo de Piezas</a>
+        <a href="#taller" class="mobile-nav-link">Joyas a Medida &amp; Taller</a>
+        <a href="#empaque" class="mobile-nav-link">Empaque &amp; Dedicatoria</a>
+        <a href="#proceso" class="mobile-nav-link">Cómo comprar</a>
+        <a href="#contacto" class="mobile-nav-link">Contacto</a>
+      </nav>
+    </div>
+
+    <!-- Barra de búsqueda rápida desplegable -->
+    <div class="search-bar-panel" id="searchPanel" hidden>
+      <div class="search-bar-inner">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+          <circle cx="11" cy="11" r="7.5" />
+          <path d="m20 20-3.8-3.8" />
+        </svg>
+        <input type="search" id="headerSearchInput" placeholder="Buscar anillo de promesa, graduación, pareja, collar..." autocomplete="off" />
+        <button type="button" class="close-search-btn" id="closeSearchBtn" aria-label="Cerrar búsqueda">&times;</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- =====================================================================
+         HERO SPLIT EDITORIAL 100% RESPONSIVO (PC, Tablet y Celular)
+         ===================================================================== -->
+    <div class="hero-scroll-track" id="heroScrollTrack">
+      <section class="hero" id="inicio" aria-label="Portada Brilla Más Joyería">
+        <div class="hero-shell">
+          <!-- Columna Editorial Izquierda (Abajo en móvil, siempre sobre fondo marfil nítido) -->
+          <div class="hero-copy-stage">
+            <div class="hero-crest-badge">
+              <span class="crest-star" aria-hidden="true">✦</span>
+              <span>Brilla Más · Tu luz, tu esencia</span>
+            </div>
+
+            <div class="hero-text-slides">
+              <article class="hero-text-panel is-active" data-text-slide="0">
+                <p class="hero-eyebrow">Colección Real · Brilla Más</p>
+                <h1 class="hero-title">Una promesa merece algo más que palabras</h1>
+                <p class="hero-subtitle">Anillos de promesa en plata ley 925 con gemas de color, corte corazón y solitarios luminosos, listos en estuche champagne.</p>
+              </article>
+
+              <article class="hero-text-panel" data-text-slide="1">
+                <p class="hero-eyebrow">Cortes de Autor &amp; Color</p>
+                <h2 class="hero-title">Esmeralda, zafiro y rubí para cada historia</h2>
+                <p class="hero-subtitle">Explora cada diseño real del catálogo y consulta tu talla exacta o disponibilidad directamente por WhatsApp.</p>
+              </article>
+
+              <article class="hero-text-panel" data-text-slide="2">
+                <p class="hero-eyebrow">Promesas, Parejas &amp; Graduaciones</p>
+                <h2 class="hero-title">Detalles infinitos para celebrar lo que importa</h2>
+                <p class="hero-subtitle">Piezas con símbolo infinito, alas y corazones en tonos rosa suave, lila y amatista con tarjeta dedicada incluida.</p>
+              </article>
+            </div>
+
+            <div class="hero-controls-bar">
+              <div class="hero-indicators" role="tablist" aria-label="Historias de portada">
+                <button type="button" class="hero-ind is-active" data-target="0" aria-label="Promesas">01</button>
+                <span class="ind-line" aria-hidden="true"></span>
+                <button type="button" class="hero-ind" data-target="1" aria-label="Bolivianita y Collares">02</button>
+                <span class="ind-line" aria-hidden="true"></span>
+                <button type="button" class="hero-ind" data-target="2" aria-label="Graduaciones">03</button>
+              </div>
+
+              <button type="button" class="hero-scroll-arrow" id="heroScrollArrow" aria-label="Desliza para descubrir las colecciones">
+                <span class="scroll-arrow-label">Desliza</span>
+                <span class="scroll-arrow-circle">
+                  <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M12 5v14" />
+                    <path d="m19 12-7 7-7-7" />
+                  </svg>
+                </span>
+              </button>
+            </div>
+          </div>
+
+          <!-- Galería Derecha (Arriba en móvil: joya real 100% centrada sin recortes) -->
+          <div class="hero-visual-stage">
+            <div class="hero-frame-arch">
+              <div class="hero-photo-slide is-active" data-photo-slide="0">
+                <img src="assets/catalogo/anillo-02-zafiro-corazon.jpg" alt="Anillo Corazón Zafiro Trenzado en estuche champagne" class="hero-photo-img" />
+                <div class="hero-floating-chip">
+                  <img src="assets/catalogo/anillo-01-rubi-trenzada.jpg" alt="" width="40" height="40" />
+                  <div>
+                    <strong>Catálogo Real · 17 Diseños</strong>
+                    <span>Estuche champagne incluido</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-photo-slide" data-photo-slide="1">
+                <img src="assets/catalogo/anillo-11-esmeralda-pera.jpg" alt="Anillo Esmeralda Pera Chevron en estuche champagne" class="hero-photo-img" />
+                <div class="hero-floating-chip">
+                  <img src="assets/catalogo/anillo-04-zafiro-oval.jpg" alt="" width="40" height="40" />
+                  <div>
+                    <strong>Gemas de Color</strong>
+                    <span>Consulta tallas por WhatsApp</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="hero-photo-slide" data-photo-slide="2">
+                <img src="assets/catalogo/anillo-13-rosa-infinito.jpg" alt="Anillo Corazón Rosa Infinito en estuche champagne" class="hero-photo-img" />
+                <div class="hero-floating-chip">
+                  <img src="assets/favicon-brilla-mas.svg" alt="" width="40" height="40" />
+                  <div>
+                    <strong>Promesas &amp; Regalos</strong>
+                    <span>Tarjeta dedicada sin costo</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         CUATRO ESPECIALIDADES DE MARCA (Acceso rápido al catálogo)
+         ===================================================================== -->
+    <section class="pillars-ribbon">
+      <div class="container pillars-ribbon-grid">
+        <button type="button" class="occasion-card" data-jump-category="Promesa & Solitarios">
+          <span class="occasion-star" aria-hidden="true">✦</span>
+          <div>
+            <h3>Promesa &amp; Solitarios</h3>
+            <p>Diseños trenzados, chevron e infinito para sellar tu historia</p>
+          </div>
+        </button>
+        <button type="button" class="occasion-card" data-jump-category="Corazón">
+          <span class="occasion-star" aria-hidden="true">✦</span>
+          <div>
+            <h3>Corte Corazón</h3>
+            <p>Zafiro, rubí, rosa suave y amatista en siluetas románticas</p>
+          </div>
+        </button>
+        <button type="button" class="occasion-card" data-jump-category="Gema de Color">
+          <span class="occasion-star" aria-hidden="true">✦</span>
+          <div>
+            <h3>Gemas de Color</h3>
+            <p>Esmeralda, aguamarina, lila, granate y zafiro oval</p>
+          </div>
+        </button>
+        <button type="button" class="occasion-card" data-jump-category="Clásicos & Cristal">
+          <span class="occasion-star" aria-hidden="true">✦</span>
+          <div>
+            <h3>Clásicos &amp; Cristal</h3>
+            <p>Solitarios luminosos y bandas de onda para uso diario</p>
+          </div>
+        </button>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         LOOKBOOK INTERACTIVO CHAMPAGNE & MARFIL (5 Escenas)
+         ===================================================================== -->
+    <div class="showcase-scroll-track" id="showcaseTrack">
+      <section class="showcase" id="colecciones" aria-label="Lookbook interactivo Brilla Más">
+        <div class="showcase-frame" id="showcaseFrame">
+
+          <!-- Barra superior del Lookbook -->
+          <div class="showcase-topbar">
+            <span class="sc-logo-pill">
+              <img src="assets/favicon-brilla-mas.svg" alt="" width="22" height="22" class="sc-logo-img" />
+              BRILLA MÁS
+            </span>
+            <div class="sc-topbar-right">
+              <button type="button" class="sc-icon-pill" aria-label="Buscar">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+              </button>
+              <button type="button" class="sc-icon-pill" aria-label="Bolsa">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M6 7h12l1 13H5L6 7Z"/><path d="M9 7a3 3 0 0 1 6 0"/></svg>
+              </button>
+              <a href="#contacto" class="sc-contact-pill">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="6" y="2" width="12" height="20" rx="2.5" />
+                  <path d="M11 18h2" />
+                </svg>
+                Contacto
+              </a>
+            </div>
+          </div>
+
+          <!-- Escenario central flexible -->
+          <div class="showcase-stage">
+            <!-- ESCENA 1: Tríptico de Momentos -->
+            <div class="sc-scene sc-scene--active" data-scene="0" id="scene0">
+              <div class="sc-triptych">
+                <div class="sc-tri-col sc-tri-col--left" data-product-id="BM-01">
+                  <article class="sc-tri-card">
+                    <img src="assets/catalogo/anillo-01-rubi-trenzada.jpg" alt="Anillo Rubí Banda Trenzada" loading="lazy" />
+                  </article>
+                  <div class="sc-intent-card">
+                    <p>Cada foto es una pieza real lista para tu historia.</p>
+                    <button type="button" class="sc-circle-arrow" aria-label="Siguiente escena">
+                      <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7l10 10M17 7v10H7"/></svg>
+                    </button>
+                  </div>
+                </div>
+
+                <div class="sc-tri-col sc-tri-col--center" data-product-id="BM-02">
+                  <article class="sc-tri-card sc-tri-card--tall">
+                    <img src="assets/catalogo/anillo-02-zafiro-corazon.jpg" alt="Anillo Corazón Zafiro Trenzado" loading="lazy" />
+                    <span class="sc-card-tag">Corte Corazón</span>
+                  </article>
+                </div>
+
+                <div class="sc-tri-col sc-tri-col--right">
+                  <article class="sc-tri-card" data-product-id="BM-11">
+                    <img src="assets/catalogo/anillo-11-esmeralda-pera.jpg" alt="Anillo Esmeralda Pera Chevron" loading="lazy" />
+                    <span class="sc-card-tag">Esmeralda Pera</span>
+                  </article>
+                  <article class="sc-tri-card sc-tri-card--bottom" data-product-id="BM-13">
+                    <img src="assets/catalogo/anillo-13-rosa-infinito.jpg" alt="Anillo Corazón Rosa Infinito" loading="lazy" />
+                    <span class="sc-card-tag">Rosa Infinito</span>
+                  </article>
+                </div>
+              </div>
+            </div>
+
+            <!-- ESCENA 2: Toma Macro Promesa -->
+            <div class="sc-scene" data-scene="1" id="scene1">
+              <div class="sc-macro-panel" data-product-id="BM-10">
+                <img src="assets/catalogo/anillo-10-solitario-luz.jpg" alt="Solitario Cristal Clásico" loading="lazy" class="sc-macro-img" />
+                <div class="sc-photo-veil"></div>
+                <h2 class="sc-macro-headline">Cuando quieres demostrar<br />que esto va en serio.</h2>
+              </div>
+            </div>
+
+            <!-- ESCENA 3: Colección de Color -->
+            <div class="sc-scene" data-scene="2" id="scene2">
+              <div class="sc-stone-panel" data-product-id="BM-04">
+                <img src="assets/catalogo/anillo-04-zafiro-oval.jpg" alt="Anillo Zafiro Real Oval Trilogía" loading="lazy" class="sc-stone-img" />
+                <div class="sc-photo-veil"></div>
+                <h2 class="sc-stone-headline">Un recuerdo tangible para cada meta y promesa.</h2>
+              </div>
+            </div>
+
+            <!-- ESCENA 4: Favoritas en Bolivia -->
+            <div class="sc-scene" data-scene="3" id="scene3">
+              <div class="sc-favorite-top">
+                <h2 class="sc-fav-title">Piezas reales del catálogo</h2>
+                <span class="sc-fav-sub">Consulta tallas y cotización directa por WhatsApp</span>
+                <button type="button" class="sc-circle-arrow sc-circle-arrow--light" aria-label="Ver catálogo completo">
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M7 7l10 10M17 7v10H7"/></svg>
+                </button>
+              </div>
+              <div class="sc-tripanel">
+                <article class="sc-tripanel-card sc-tripanel-card--img" data-product-id="BM-05">
+                  <img src="assets/catalogo/anillo-05-aguamarina-trio.jpg" alt="Anillo Aguamarina Trilogía" loading="lazy" />
+                </article>
+                <div class="sc-tripanel-card sc-tripanel-card--metric">
+                  <span class="sc-metric-num">17</span>
+                  <p class="sc-metric-text">Diseños reales disponibles para entrega en estuche champagne en toda Bolivia</p>
+                </div>
+                <article class="sc-tripanel-card sc-tripanel-card--expand" data-product-id="BM-14">
+                  <img src="assets/catalogo/anillo-14-lila-pera.jpg" alt="Anillo Lila Pera Trilogía" loading="lazy" />
+                </article>
+              </div>
+            </div>
+
+            <!-- ESCENA 5: Cierre Editorial & Unboxing -->
+            <div class="sc-scene" data-scene="4" id="scene4">
+              <div class="sc-founder-row">
+                <div class="sc-founder-text">
+                  <blockquote class="sc-founder-quote">“No vendemos solo el metal o la piedra: acompañamos el instante exacto en que entregas una promesa o celebras un logro.”</blockquote>
+                  <div class="sc-founder-sig">
+                    <span class="sc-sig-name">Brilla Más · Joyería</span>
+                    <span class="sc-sig-role">Tu luz, tu esencia</span>
+                  </div>
+                </div>
+                <div class="sc-founder-portrait">
+                  <img src="assets/favicon-brilla-mas.svg" alt="Emblema Brilla Más" loading="lazy" />
+                </div>
+              </div>
+              <article class="sc-closer-ring" data-product-id="BM-03">
+                <img src="assets/catalogo/anillo-03-rubi-chevron.jpg" alt="Anillo Rubí Corona Chevron" loading="lazy" />
+              </article>
+            </div>
+          </div>
+
+          <!-- Barra inferior del Lookbook -->
+          <div class="showcase-bottombar">
+            <span class="sc-bottom-brand">BRILLA MÁS</span>
+            <div class="sc-scene-dots" id="scSceneDots" role="tablist" aria-label="Escenas del lookbook">
+              <button type="button" class="sc-dot is-active" data-scene-target="0" aria-label="Escena 1">01</button>
+              <button type="button" class="sc-dot" data-scene-target="1" aria-label="Escena 2">02</button>
+              <button type="button" class="sc-dot" data-scene-target="2" aria-label="Escena 3">03</button>
+              <button type="button" class="sc-dot" data-scene-target="3" aria-label="Escena 4">04</button>
+              <button type="button" class="sc-dot" data-scene-target="4" aria-label="Escena 5">05</button>
+            </div>
+            <p class="sc-bottom-copy">Cada pieza incluye estuche champagne y tarjeta de dedicatoria lista para regalar.</p>
+            <a href="#catalogo" class="sc-explore-group">
+              <span class="sc-explore-pill">Ver catálogo</span>
+              <span class="sc-explore-circle" aria-hidden="true">↓</span>
+            </a>
+          </div>
+
+        </div>
+      </section>
+    </div>
+
+    <!-- =====================================================================
+         CATÁLOGO FILTRABLE POR LÍNEA Y CATEGORÍA
+         ===================================================================== -->
+    <section class="catalog-section section-pad" id="catalogo">
+      <div class="container">
+        <div class="catalog-top reveal">
+          <div class="catalog-header-row">
+            <div>
+              <span class="eyebrow">Colección curada</span>
+              <h2 class="section-title">Encuentra la pieza para tu momento</h2>
+            </div>
+
+            <div class="catalog-quick-actions">
+              <button type="button" class="btn-upload-trigger" id="openCategoryModalBtn" hidden>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 6h16M4 12h10M4 18h6M19 15v6M16 18h6" />
+                </svg>
+                <span>Crear nueva categoría</span>
+              </button>
+              <button type="button" class="btn-upload-trigger" id="openUploadModalBtn" hidden>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+                <span>Subir joya</span>
+              </button>
+              <button type="button" class="btn-admin-logout" id="adminLogoutBtn" hidden title="Cerrar sesión de administrador">
+                <span>Salir admin</span>
+              </button>
+              <a href="https://wa.me/59163965648?text=Hola%20Brilla%20M%C3%A1s%2C%20quisiera%20asesor%C3%ADa%20para%20elegir%20una%20joya." class="btn-wa-direct" id="catalogWaDirectBtn" target="_blank" rel="noopener">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
+                </svg>
+                <span>Asesoría por WhatsApp</span>
+              </a>
+            </div>
+          </div>
+
+          <div class="catalog-controls">
+            <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filtrar por categoría, tipo o piedra">
+              <!-- Renderizado dinámicamente desde app.js -->
+            </div>
+
+            <div class="catalog-search-wrap">
+              <input type="search" id="catalogSearchInput" class="catalog-search" placeholder="Buscar rubí, matrimonio, collar, dije, pulsera..." aria-label="Filtrar catálogo" />
+            </div>
+          </div>
+        </div>
+
+        <div class="catalog-grid" id="catalogGrid" aria-live="polite">
+          <!-- Renderizado dinámicamente desde app.js -->
+        </div>
+
+        <div class="catalog-empty" id="catalogEmpty" hidden>
+          <p class="catalog-empty-title" id="catalogEmptyTitle">Próximamente sumaremos piezas en esta categoría</p>
+          <p class="catalog-empty-sub" id="catalogEmptySub">Podemos enviarte fotos disponibles o fabricarla a tu medida por WhatsApp.</p>
+          <div class="catalog-empty-actions">
+            <a href="https://wa.me/59163965648?text=Hola%20Brilla%20M%C3%A1s%2C%20quisiera%20consultar%20piezas%20disponibles." class="btn-wa-direct" id="emptyCategoryWaBtn" target="_blank" rel="noopener">
+              <span>Consultar por WhatsApp</span>
+            </a>
+            <a href="#taller" class="btn-secondary-inline" id="emptyCategoryCustomBtn">Pedir a medida</a>
+            <button type="button" class="btn-text-reset" id="emptyResetFilterBtn">Ver todas</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         SECCIÓN: JOYAS A MEDIDA Y TALLER / ARREGLOS
+         ===================================================================== -->
+    <section class="bespoke-section section-pad" id="taller">
+      <div class="container">
+        <div class="bespoke-grid">
+          <div class="bespoke-intro reveal">
+            <span class="eyebrow">Joyas a Medida y Taller / Arreglos</span>
+            <h2 class="section-title">Fabricamos a medida, arreglamos y restauramos tus joyas</h2>
+            <p class="bespoke-lead">
+              ¿Sueñas con un diseño único, necesitas ajustar la talla de un anillo o devolverle la vida a una pieza especial? Nuestro taller trabaja pedidos personalizados, arreglos de precisión y restauraciones en oro y plata.
+            </p>
+
+            <div class="bespoke-services" id="bespokeServiceCards" role="tablist" aria-label="Tipo de servicio de taller">
+              <button type="button" class="bespoke-service-card is-active" data-service="Fabricación a medida" role="tab" aria-selected="true">
+                <span class="bespoke-card-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M6 3h12l4 6-10 13L2 9Z" />
+                    <path d="M11 3 8 9l4 13 4-13-3-6" />
+                    <path d="M2 9h20" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Fabricación a medida</h3>
+                  <p>Anillos de promoción, matrimonio, compromiso, dijes o réplicas desde tu boceto o foto de referencia.</p>
+                </div>
+              </button>
+
+              <button type="button" class="bespoke-service-card" data-service="Arreglo / Reparación" role="tab" aria-selected="false">
+                <span class="bespoke-card-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.77-3.77a6 6 0 0 1-7.94 7.94l-6.91 6.91a2.12 2.12 0 0 1-3-3l6.91-6.91a6 6 0 0 1 7.94-7.94l-3.76 3.76Z" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Arreglo / Reparación y Talla</h3>
+                  <p>Redimensionar talla de anillos, soldar cadenas o pulseras, reforzar garras y asegurar piedras sueltas.</p>
+                </div>
+              </button>
+
+              <button type="button" class="bespoke-service-card" data-service="Restauración / Mejorar joya antigua" role="tab" aria-selected="false">
+                <span class="bespoke-card-icon" aria-hidden="true">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M12 3l1.9 5.8L20 11l-6.1 2.2L12 19l-1.9-5.8L4 11l6.1-2.2Z" />
+                  </svg>
+                </span>
+                <div>
+                  <h3>Pulido, Grabado y Restauración</h3>
+                  <p>Limpieza profunda, baño de oro o rodio, grabados personalizados y renovación completa de joyas antiguas.</p>
+                </div>
+              </button>
+            </div>
+          </div>
+
+          <div class="bespoke-form-card reveal">
+            <span class="modal-eyebrow">Taller Brilla Más · WhatsApp Directo</span>
+            <h3 class="bespoke-form-title">Solicita tu trabajo en taller</h3>
+            <p class="bespoke-form-sub">Completa estos datos y abriremos WhatsApp (+591 639 65648) con tu solicitud lista para enviar.</p>
+
+            <form class="bespoke-form" id="customOrderForm">
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="bespokeServiceSelect">Tipo de servicio *</label>
+                  <select id="bespokeServiceSelect" required>
+                    <option value="Fabricación a medida">Fabricación a medida</option>
+                    <option value="Arreglo / Reparación">Arreglo / Reparación</option>
+                    <option value="Redimensionar talla">Redimensionar talla</option>
+                    <option value="Pulido / Limpieza / Baño">Pulido / Limpieza / Baño</option>
+                    <option value="Grabado personalizado">Grabado personalizado</option>
+                    <option value="Restauración / Mejorar joya antigua">Restauración / Mejorar joya antigua</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="bespokePieceSelect">Tipo de pieza *</label>
+                  <select id="bespokePieceSelect" required>
+                    <option value="Anillo">Anillo</option>
+                    <option value="Collar / Gargantilla">Collar / Gargantilla</option>
+                    <option value="Cadena">Cadena</option>
+                    <option value="Pulsera / Esclava">Pulsera / Esclava</option>
+                    <option value="Arete / Argolla / Topo">Arete / Argolla / Topo</option>
+                    <option value="Dije / Medalla">Dije / Medalla</option>
+                    <option value="Conjunto / Set">Conjunto / Set</option>
+                    <option value="Otro">Otro</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="bespokeMaterialSelect">Material deseado o actual *</label>
+                  <select id="bespokeMaterialSelect" required>
+                    <option value="Por asesorar">Por asesorar</option>
+                    <option value="Plata Ley 925">Plata Ley 925</option>
+                    <option value="Oro 18K (amarillo / blanco / rosado)">Oro 18K</option>
+                    <option value="Oro 14K / Oro nacional">Oro 14K / Oro nacional</option>
+                    <option value="Baño de oro / rodio">Baño de oro / rodio</option>
+                    <option value="Con Bolivianita u otra gema">Con Bolivianita / gema</option>
+                    <option value="Otro material">Otro material</option>
+                  </select>
+                </div>
+
+                <div class="form-field">
+                  <label for="bespokeBudgetInput">Presupuesto estimado o talla (opcional)</label>
+                  <input type="text" id="bespokeBudgetInput" placeholder="Ej. Talla 7 · Aprox. Bs. 350 · para agosto" />
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="bespokeDescInput">Detalles / descripción de lo que necesitas *</label>
+                <textarea id="bespokeDescInput" rows="3" placeholder="Ej. Quiero un anillo de promoción en plata ley 925 con grabado interior, o ajustar talla / soldar cadena..." required></textarea>
+              </div>
+
+              <label class="bespoke-checkbox-row" for="bespokePhotoRefCheck">
+                <input type="checkbox" id="bespokePhotoRefCheck" />
+                <span>Enviaré foto de referencia por WhatsApp al abrir el chat</span>
+              </label>
+
+              <button type="submit" class="btn-primary bespoke-submit-btn">
+                <span>Enviar solicitud por WhatsApp</span>
+              </button>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         EXPERIENCIA DE EMPAQUE, UNBOXING Y DEDICATORIA
+         ===================================================================== -->
+    <section class="craft-section section-pad" id="empaque">
+      <div class="container craft-grid">
+        <div class="craft-media reveal">
+          <div class="craft-image-frame">
+            <img src="assets/packaging-brilla-mas.jpg" alt="Estuche champagne y cinta satinada de Brilla Más Joyería" loading="lazy" />
+          </div>
+          <div class="craft-caption">
+            <span>Presentación de regalo incluida</span>
+            <span>Champagne · Satén · Dedicatoria</span>
+          </div>
+        </div>
+
+        <div class="craft-body reveal">
+          <span class="eyebrow">Experiencia de entrega</span>
+          <h2 class="section-title">Delicada desde el primer vistazo hasta abrir el estuche</h2>
+          <p class="craft-text">
+            En <strong>Brilla Más</strong> cuidamos tanto la pieza como el instante en que la entregas. Cada pedido sale listo para emocionar, sin que tengas que preocuparte por el envoltorio.
+          </p>
+
+          <ul class="craft-pillars">
+            <li class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h3>Estuche rígido marfil y champagne</h3>
+                <p>Interior suave aterciopelado que protege la joya y realza su brillo al momento de abrirlo.</p>
+              </div>
+            </li>
+
+            <li class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h3>Bolsa con cinta de satén y tarjeta dedicada</h3>
+                <p>Incluimos tarjeta personalizada con tu mensaje para promesa, aniversario, cumpleaños o graduación.</p>
+              </div>
+            </li>
+
+            <li class="pillar-item">
+              <div class="pillar-icon" aria-hidden="true">✦</div>
+              <div>
+                <h3>Asesoría clara de tallas y materiales</h3>
+                <p>Te guiamos paso a paso por WhatsApp para acertar con la medida exacta del anillo y el material ideal.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         CÓMO COMPRAR (Secuencia real de 4 pasos)
+         ===================================================================== -->
+    <section class="process-section section-pad" id="proceso">
+      <div class="container">
+        <div class="section-header centered reveal">
+          <span class="eyebrow">Compra sencilla y acompañada</span>
+          <h2 class="section-title">De tu elección al momento de entregarla</h2>
+        </div>
+
+        <ol class="process-timeline reveal">
+          <li class="process-step">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">1</span>
+            </div>
+            <h3>Elige tu pieza</h3>
+            <p>Explora anillos de promesa, sets de pareja o joyas de graduación y agrégala a tu bolsa o consulta directo.</p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">2</span>
+            </div>
+            <h3>Confirma talla y mensaje</h3>
+            <p>Por WhatsApp verificamos disponibilidad, medida exacta del anillo y el texto de tu tarjeta de dedicatoria.</p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">3</span>
+            </div>
+            <h3>Preparamos el estuche</h3>
+            <p>Revisamos el acabado de la pieza y armamos el empaque champagne con papel seda y cinta satinada.</p>
+          </li>
+
+          <li class="process-step">
+            <div class="step-top">
+              <span class="step-icon" aria-hidden="true">4</span>
+            </div>
+            <h3>Recíbela lista para brillar</h3>
+            <p>Coordinamos entrega rápida o envío seguro a cualquiera de los 9 departamentos de Bolivia.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         HISTORIAS REALES Y COMPROMISO DE MARCA (Tono cálido Champagne/Espresso)
+         ===================================================================== -->
+    <section class="stories-showcase section-pad" id="nosotros">
+      <div class="container dark-grid">
+        <div class="dark-left reveal">
+          <span class="eyebrow eyebrow--warm">Historias que nos inspiran</span>
+          <h2 class="section-title">Momentos celebrados con Brilla Más</h2>
+
+          <div class="testimonial-carousel" id="testimonialCarousel">
+            <blockquote class="testimonial-quote is-active">
+              <p>“Me ayudaron a descubrir la talla del anillo de promesa sin que mi novia sospechara nada. Cuando abrió la cajita champagne y leyó la tarjeta se emocionó muchísimo.”</p>
+              <footer>Mateo R. · Anillo de promesa en Santa Cruz</footer>
+            </blockquote>
+            <blockquote class="testimonial-quote">
+              <p>“Buscábamos un regalo especial por la graduación de mi hermana. La medalla y los aretes llegaron en su bolsa con cinta satinada, listos para entregar.”</p>
+              <footer>Fernanda G. · Regalo de graduación en La Paz</footer>
+            </blockquote>
+            <blockquote class="testimonial-quote">
+              <p>“Pedimos nuestro par de anillos por aniversario. La atención por WhatsApp fue súper cercana, clara con los materiales y el envío llegó puntual.”</p>
+              <footer>Camila &amp; Diego · Aniversario en Cochabamba</footer>
+            </blockquote>
+          </div>
+
+          <div class="testimonial-dots" id="testimonialDots" role="tablist" aria-label="Testimonios">
+            <button type="button" class="t-dot is-active" data-t="0" aria-label="Historia 1"></button>
+            <button type="button" class="t-dot" data-t="1" aria-label="Historia 2"></button>
+            <button type="button" class="t-dot" data-t="2" aria-label="Historia 3"></button>
+          </div>
+        </div>
+
+        <div class="dark-right reveal">
+          <div class="metrics-grid">
+            <div class="metric-box">
+              <span class="metric-val">+1,200</span>
+              <span class="metric-label">Promesas y logros celebrados</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">18K · 925</span>
+              <span class="metric-label">Metales nobles seleccionados</span>
+            </div>
+            <div class="metric-box">
+              <span class="metric-val">Bolivia</span>
+              <span class="metric-label">Envíos seguros a los 9 departamentos</span>
+            </div>
+          </div>
+
+          <div class="guarantee-card">
+            <div class="guarantee-badge">Compromiso Brilla Más</div>
+            <h3>Presentación impecable y respaldo real</h3>
+            <p>Cada joya incluye estuche rígido, bolsa con cinta satinada, tarjeta dedicada sin costo adicional y guía de cuidado para conservar su luz.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- =====================================================================
+         FRANJA DE BENEFICIOS
+         ===================================================================== -->
+    <section class="benefits-strip">
+      <div class="container benefits-grid">
+        <div class="benefit-item">
+          <span class="benefit-star" aria-hidden="true">✦</span>
+          <span>Empaque champagne y tarjeta dedicada incluidos</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-star" aria-hidden="true">✦</span>
+          <span>Asesoría de tallas directa por WhatsApp</span>
+        </div>
+        <div class="benefit-item">
+          <span class="benefit-star" aria-hidden="true">✦</span>
+          <span>Envíos asegurados en toda Bolivia</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- =====================================================================
+       FOOTER ESTRUCTURADO BRILLA MÁS
+       ===================================================================== -->
+  <footer class="site-footer" id="contacto">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <img src="assets/logo-brilla-mas.svg" alt="Brilla Más Joyería" class="footer-logo-img" width="185" height="72" />
+        <p class="footer-desc">
+          Joyas para celebrar lo que te hace brillar. Anillos de promesa, regalos para parejas y detalles inolvidables para cada graduación y logro.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Colecciones</h4>
+        <ul>
+          <li><a href="#catalogo" data-jump-category="Anillos de promesa">Anillos de promesa</a></li>
+          <li><a href="#catalogo" data-jump-category="Anillos de promoción / Graduación">Anillos de promoción / Graduación</a></li>
+          <li><a href="#catalogo" data-jump-category="Anillos de matrimonio / Aros de boda">Matrimonio y Compromiso</a></li>
+          <li><a href="#catalogo" data-jump-category="Collares y Gargantillas">Collares y Gargantillas</a></li>
+          <li><a href="#catalogo" data-jump-category="Dijes y Medallas">Dijes y Medallas</a></li>
+          <li><a href="#catalogo" data-jump-category="Pulseras y Esclavas">Pulseras y Esclavas</a></li>
+          <li><a href="#taller">Joyas a Medida &amp; Taller</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Atención Directa</h4>
+        <ul>
+          <li><a href="https://wa.me/59163965648?text=Hola%20Brilla%20M%C3%A1s%2C%20quisiera%20encontrar%20la%20pieza%20perfecta." id="footerWaLink" target="_blank" rel="noopener">WhatsApp Oficial · +591 639 65648</a></li>
+          <li><span>Lun – Sáb · 09:30 a 19:30</span></li>
+          <li><span>Envíos a los 9 departamentos de Bolivia</span></li>
+          <li><span>Cotización directa por WhatsApp</span></li>
+        </ul>
+      </div>
+
+      <div class="footer-col footer-newsletter">
+        <h4>¿Buscas ayuda para elegir?</h4>
+        <p>Déjanos tu WhatsApp o consulta directa para guiarte con tallas y opciones.</p>
+        <form class="newsletter-form" id="newsletterForm">
+          <input type="text" id="newsletterInput" placeholder="Tu número de WhatsApp o correo" required aria-label="WhatsApp o correo" />
+          <button type="submit">Enviar</button>
+        </form>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>© <span id="currentYear"></span> Brilla Más Joyería. Celebrar lo que importa, hacerlo permanecer.</span>
+      <div class="footer-bottom-right">
+        <span>Tu luz, tu esencia · Bolivia</span>
+        <button type="button" class="admin-access-link" id="openAdminLoginBtn">Acceso Admin</button>
+      </div>
+    </div>
+  </footer>
+
+  <!-- =====================================================================
+       MODAL DE DETALLE DE JOYA (Con ocasión para tarjeta de dedicatoria)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="productModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Cerrar detalle">&times;</button>
+      <div class="modal-media">
+        <img id="modalImg" src="" alt="" />
+      </div>
+      <div class="modal-body">
+        <span class="modal-eyebrow" id="modalEyebrow">Línea Brilla Más</span>
+        <h2 class="modal-title" id="modalTitle">Nombre de la joya</h2>
+        <p class="modal-desc" id="modalDesc">Descripción de la joya.</p>
+
+        <dl class="modal-specs">
+          <div class="spec-row">
+            <dt>Material:</dt>
+            <dd id="modalMaterial">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Colección:</dt>
+            <dd id="modalCategory">—</dd>
+          </div>
+          <div class="spec-row">
+            <dt>Incluye:</dt>
+            <dd id="modalAvailability">Estuche champagne + tarjeta dedicada</dd>
+          </div>
+        </dl>
+
+        <div class="occasion-picker">
+          <label for="modalOccasionSelect">Ocasión para tu tarjeta de regalo:</label>
+          <select id="modalOccasionSelect">
+            <option value="Promesa / Pareja">Promesa / Pareja</option>
+            <option value="Graduación / Logro">Graduación / Logro</option>
+            <option value="Aniversario">Aniversario</option>
+            <option value="Cumpleaños / Regalo especial">Cumpleaños / Regalo especial</option>
+            <option value="Para mí">Para mí</option>
+          </select>
+        </div>
+
+        <div class="modal-actions">
+          <a href="#" class="btn-primary" id="modalWhatsappBtn" target="_blank" rel="noopener">
+            <span>Consultar disponibilidad por WhatsApp</span>
+          </a>
+          <button type="button" class="btn-secondary" id="modalAddBagBtn">
+            Añadir a mi selección
+          </button>
+        </div>
+
+        <div class="modal-admin-bar" id="modalAdminBar" hidden>
+          <button type="button" class="btn-admin-inline" id="modalEditProductBtn">Editar pieza</button>
+          <button type="button" class="btn-admin-inline btn-admin-inline--danger" id="modalDeleteProductBtn">Eliminar pieza</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       DRAWER DE BOLSA DE CONSULTA
+       ===================================================================== -->
+  <div class="drawer-backdrop" id="bagDrawer" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-label="Bolsa de Consulta">
+    <aside class="bag-drawer">
+      <div class="bag-drawer-header">
+        <div>
+          <span class="eyebrow">Tu selección</span>
+          <h3>Bolsa de Consulta</h3>
+        </div>
+        <button type="button" class="modal-close" id="closeBagBtn" aria-label="Cerrar bolsa">&times;</button>
+      </div>
+
+      <div class="bag-items" id="bagItemsContainer"></div>
+
+      <div class="bag-drawer-footer">
+        <div class="bag-total-row">
+          <span>Piezas seleccionadas</span>
+          <strong id="bagCountSummary">0 piezas</strong>
+        </div>
+        <a href="#" class="btn-primary" id="bagWhatsappBtn" target="_blank" rel="noopener">
+          <span>Consultar selección por WhatsApp</span>
+        </a>
+      </div>
+    </aside>
+  </div>
+
+  <!-- =====================================================================
+       MODAL PARA SUBIR JOYAS AL CATÁLOGO (Sin precios públicos)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="uploadModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="uploadModalTitle">
+    <div class="modal-card modal-card--upload">
+      <button type="button" class="modal-close" id="closeUploadModalBtn" aria-label="Cerrar formulario">&times;</button>
+
+      <div class="upload-preview-pane">
+        <label class="upload-dropzone" id="uploadDropzone" for="uploadImageFile">
+          <input type="file" id="uploadImageFile" accept="image/jpeg,image/png,image/webp" hidden />
+          <img id="uploadPreviewImg" src="" alt="Vista previa de la joya" hidden />
+          <div class="upload-placeholder" id="uploadPlaceholder">
+            <span class="upload-icon" aria-hidden="true">
+              <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="3" y="3" width="18" height="18" rx="3" />
+                <circle cx="8.5" cy="8.5" r="1.5" />
+                <path d="m21 15-5-5L5 21" />
+              </svg>
+            </span>
+            <strong>Sube una foto de la joya</strong>
+            <span>Toca para elegir de tu galería o arrastra aquí</span>
+          </div>
+        </label>
+      </div>
+
+      <form class="upload-form" id="uploadProductForm">
+        <span class="modal-eyebrow" id="uploadModalEyebrow">Catálogo Brilla Más</span>
+        <h2 class="modal-title" id="uploadModalTitle">Añadir Nueva Pieza</h2>
+
+        <div class="form-field">
+          <label for="uploadName">Nombre de la joya *</label>
+          <input type="text" id="uploadName" placeholder="Ej. Anillo de Promesa Luz Eterna" required />
+        </div>
+
+        <div class="form-row-2">
+          <div class="form-field">
+            <label for="uploadTipo">Tipo de pieza *</label>
+            <select id="uploadTipo" required>
+              <option value="Anillos">Anillos</option>
+              <option value="Collares y Gargantillas">Collares y Gargantillas</option>
+              <option value="Cadenas">Cadenas</option>
+              <option value="Dijes y Medallas">Dijes y Medallas</option>
+              <option value="Pulseras y Esclavas">Pulseras y Esclavas</option>
+              <option value="Aretes, Argollas y Topos">Aretes, Argollas y Topos</option>
+              <option value="Conjuntos / Sets de joyería">Conjuntos / Sets de joyería</option>
+              <option value="Tobilleras">Tobilleras</option>
+              <option value="Pines / Broches">Pines / Broches</option>
+              <option value="Relojería / Accesorios">Relojería / Accesorios</option>
+              <option value="Regalos personalizados / Grabados">Regalos personalizados / Grabados</option>
+              <option value="Otro">Otro</option>
+            </select>
+          </div>
+
+          <div class="form-field">
+            <label for="uploadCategory">Categoría / Colección *</label>
+            <div class="category-select-row">
+              <select id="uploadCategory" required>
+                <!-- Opciones cargadas dinámicamente desde app.js -->
+              </select>
+              <button type="button" class="btn-add-cat-inline" id="toggleInlineNewCatBtn" title="Crear nueva categoría">+ Nueva</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="inline-new-cat-box" id="inlineNewCatBox" hidden>
+          <div class="inline-new-cat-inputs">
+            <input type="text" id="inlineNewCatInput" placeholder="Nombre (ej. Anillos de 15 años)" maxlength="56" aria-label="Nombre de la nueva categoría" />
+            <span class="slug-preview-badge" id="inlineNewCatSlugPreview">slug: —</span>
+          </div>
+          <button type="button" class="btn-inline-confirm" id="inlineNewCatConfirmBtn">Crear</button>
+        </div>
+
+        <div class="form-field">
+          <label for="uploadMaterial">Material / Acabado</label>
+          <input type="text" id="uploadMaterial" placeholder="Ej. Oro 18K · Circón Suizo" />
+        </div>
+
+        <div class="form-field">
+          <label for="uploadDisponible">Disponibilidad / Presentación</label>
+          <input type="text" id="uploadDisponible" placeholder="Disponible · Estuche champagne + tarjeta dedicada" />
+        </div>
+
+        <div class="form-field">
+          <label for="uploadImageUrl">Link directo de imagen (opcional si subes foto)</label>
+          <input type="url" id="uploadImageUrl" placeholder="https://... (deja vacío si subiste una foto arriba)" />
+          <small class="field-hint">Si subes una foto arriba, se comprime a WebP/JPEG y se guarda directo en tu galería segura de Brilla Más.</small>
+        </div>
+
+        <div class="form-field">
+          <label for="uploadDesc">Descripción breve</label>
+          <textarea id="uploadDesc" rows="2" placeholder="Significado, detalles del engaste o qué incluye..."></textarea>
+        </div>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary" id="uploadSubmitBtn">
+            <span>Publicar en el catálogo</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL DE INICIO DE SESIÓN ADMIN
+       ===================================================================== -->
+  <div class="modal-backdrop" id="adminLoginModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+    <div class="modal-card modal-card--login">
+      <button type="button" class="modal-close" id="closeAdminLoginBtn" aria-label="Cerrar acceso">&times;</button>
+      <form class="upload-form" id="adminLoginForm">
+        <span class="modal-eyebrow">Gestión de tienda</span>
+        <h2 class="modal-title" id="adminLoginTitle">Acceso Brilla Más</h2>
+        <p class="modal-desc">Ingresa con la cuenta autorizada para publicar o administrar joyas del catálogo.</p>
+
+        <div class="form-field">
+          <label for="adminEmailInput">Correo electrónico</label>
+          <input type="email" id="adminEmailInput" placeholder="joyeriabrillamas@gmail.com" autocomplete="username" required />
+        </div>
+
+        <div class="form-field">
+          <label for="adminPassInput">Contraseña</label>
+          <div class="password-input-wrap">
+            <input type="password" id="adminPassInput" placeholder="••••••••" autocomplete="current-password" required />
+            <button
+              type="button"
+              class="password-toggle-btn"
+              id="toggleAdminPassBtn"
+              aria-label="Mostrar contraseña"
+              aria-pressed="false"
+              title="Mostrar u ocultar contraseña"
+            >
+              <svg class="icon-eye-open" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2.062 12.348a1 1 0 0 1 0-.696 10.75 10.75 0 0 1 19.876 0 1 1 0 0 1 0 .696 10.75 10.75 0 0 1-19.876 0" />
+                <circle cx="12" cy="12" r="3" />
+              </svg>
+              <svg class="icon-eye-off" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" hidden>
+                <path d="M10.733 5.076a10.744 10.744 0 0 1 11.205 6.575 1 1 0 0 1 0 .696 10.747 10.747 0 0 1-1.444 2.49" />
+                <path d="M14.084 14.158a3 3 0 0 1-4.242-4.242" />
+                <path d="M17.479 17.499a10.75 10.75 0 0 1-15.417-5.151 1 1 0 0 1 0-.696 10.75 10.75 0 0 1 4.446-5.143" />
+                <path d="m2 2 20 20" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
+        <p class="login-error" id="adminLoginError" hidden>Correo o contraseña incorrectos. Verifica tus datos e intenta de nuevo.</p>
+
+        <div class="modal-actions">
+          <button type="submit" class="btn-primary" id="adminLoginSubmitBtn">
+            <span>Ingresar al catálogo</span>
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       MODAL DE GESTIÓN DE CATEGORÍAS (ADMIN)
+       ===================================================================== -->
+  <div class="modal-backdrop" id="categoryModal" hidden aria-hidden="true" role="dialog" aria-modal="true" aria-labelledby="categoryModalTitle">
+    <div class="modal-card modal-card--login">
+      <button type="button" class="modal-close" id="closeCategoryModalBtn" aria-label="Cerrar categorías">&times;</button>
+      <div class="upload-form">
+        <span class="modal-eyebrow">Gestión de catálogo</span>
+        <h2 class="modal-title" id="categoryModalTitle">Administrar categorías</h2>
+        <p class="modal-desc">Crea, renombra o elimina categorías. Los cambios se reflejan al instante en los filtros y al editar o publicar joyas.</p>
+
+        <form class="category-add-form" id="addCategoryForm">
+          <div class="form-field">
+            <label for="newCategoryModalInput">Nombre de categoría *</label>
+            <div class="category-select-row">
+              <input type="text" id="newCategoryModalInput" placeholder="Ej. Anillos de 15 años, Esmeraldas..." maxlength="56" required />
+              <button type="submit" class="btn-inline-confirm">Crear</button>
+            </div>
+          </div>
+          <div class="slug-auto-row">
+            <span>Slug automático:</span>
+            <code id="newCategorySlugPreview">—</code>
+          </div>
+        </form>
+
+        <div class="category-manager-list" id="categoryManagerList" aria-label="Lista de categorías activas">
+          <!-- Renderizado dinámicamente desde app.js -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- =====================================================================
+       BOTÓN FLOTANTE DE WHATSAPP DIRECTO (+591 639 65648)
+       ===================================================================== -->
+  <a
+    href="https://wa.me/59163965648?text=Hola%20Brilla%20M%C3%A1s%2C%20quisiera%20consultar%20por%20una%20joya%20de%20promesa%20o%20graduaci%C3%B3n."
+    class="wa-float-btn"
+    id="waFloatBtn"
+    target="_blank"
+    rel="noopener"
+    aria-label="Escribir por WhatsApp al +591 639 65648"
+  >
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+      <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.5.22.57.34.08.13.08.73-.17 1.43z" />
+    </svg>
+    <span class="wa-float-label">Comprar por WhatsApp</span>
+  </a>
+
+  <!-- =====================================================================
+       TOAST NOTIFICATION
+       ===================================================================== -->
+  <div class="toast" id="toastNotification" role="status" aria-live="polite" hidden>
+    <div class="toast-check" aria-hidden="true">✦</div>
+    <div class="toast-body">
+      <strong id="toastTitle">Añadido a tu bolsa</strong>
+      <span id="toastSub">Puedes enviar tu consulta por WhatsApp cuando gustes.</span>
+    </div>
+    <button type="button" class="toast-action" id="toastViewBagBtn">Ver bolsa</button>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="app.js?v=20261219e"></script>
+</body>
+</html>

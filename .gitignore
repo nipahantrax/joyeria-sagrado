@@ -1,0 +1,11 @@
+# Herramientas / archivos locales pesados que no van al repositorio
+.vercel
+.agents
+skills-lock.json
+catalogo real/
+*.mp4
+*.zip
+*.jfif
+*.webp
+.env
+.env.*
