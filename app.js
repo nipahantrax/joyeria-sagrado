@@ -25,7 +25,13 @@ const supabaseClient =
   CONFIG.SUPABASE_PUBLISHABLE_KEY &&
   window.supabase &&
   typeof window.supabase.createClient === 'function'
-    ? window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_PUBLISHABLE_KEY)
+    ? window.supabase.createClient(CONFIG.SUPABASE_URL, CONFIG.SUPABASE_PUBLISHABLE_KEY, {
+        auth: {
+          persistSession: true,
+          autoRefreshToken: true,
+          storageKey: 'sagrado_supabase_auth',
+        },
+      })
     : null;
 
 /* ============================================================================
@@ -246,6 +252,7 @@ const STORAGE_KEYS = {
   CUSTOM_CATEGORIES: 'sagrado_custom_categories',
   HIDDEN_CATEGORIES: 'sagrado_hidden_categories',
   RENAMED_CATEGORIES: 'sagrado_renamed_categories',
+  SAVED_ADMIN_LOGIN: 'sagrado_saved_admin_login',
 };
 
 // Taxonomía completa de joyería fina para Joyería Sagrado (Plata 950 & Oro 18K)
@@ -670,7 +677,7 @@ function normalizeProductRow(row, idx = 0) {
     categoria: row.categoria || 'Promesa & Solitarios',
     tipo: row.tipo || 'Anillos',
     coleccion: row.coleccion || row.categoria || 'Joyería Sagrado',
-    material: row.material || 'Plata Ley 950',
+    material: row.material || 'Plata 950',
     descripcion: row.descripcion || '',
     imagen_url: row.imagen_url || FALLBACK_PRODUCTS[0].imagen_url,
     disponible: row.disponible || 'Disponible · Estuche de presentación + tarjeta dedicada',
@@ -2044,12 +2051,65 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   });
 
-  // Login de Administrador
+  // Login de Administrador (con opción para guardar usuario y contraseña)
   const adminLoginModal = document.getElementById('adminLoginModal');
   const adminLoginForm = document.getElementById('adminLoginForm');
   const adminLoginError = document.getElementById('adminLoginError');
+  const adminEmailInput = document.getElementById('adminEmailInput');
   const adminPassInput = document.getElementById('adminPassInput');
+  const rememberAdminCheck = document.getElementById('rememberAdminCheck');
   const toggleAdminPassBtn = document.getElementById('toggleAdminPassBtn');
+
+  function loadSavedAdminCredentials() {
+    try {
+      const raw = localStorage.getItem(STORAGE_KEYS.SAVED_ADMIN_LOGIN);
+      if (!raw) return null;
+      const parsed = JSON.parse(raw);
+      if (!parsed || typeof parsed !== 'object') return null;
+      return {
+        email: typeof parsed.email === 'string' ? parsed.email : '',
+        password: typeof parsed.password === 'string' ? parsed.password : '',
+      };
+    } catch {
+      return null;
+    }
+  }
+
+  function saveAdminCredentials(email, password) {
+    try {
+      localStorage.setItem(
+        STORAGE_KEYS.SAVED_ADMIN_LOGIN,
+        JSON.stringify({ email, password })
+      );
+    } catch {
+      // Ignorar si el navegador restringe almacenamiento local
+    }
+  }
+
+  function clearSavedAdminCredentials() {
+    try {
+      localStorage.removeItem(STORAGE_KEYS.SAVED_ADMIN_LOGIN);
+    } catch {
+      // Ignorar errores silenciosos
+    }
+  }
+
+  function hydrateSavedAdminFields() {
+    const saved = loadSavedAdminCredentials();
+    if (saved && (saved.email || saved.password)) {
+      if (adminEmailInput) adminEmailInput.value = saved.email;
+      if (adminPassInput) adminPassInput.value = saved.password;
+      if (rememberAdminCheck) rememberAdminCheck.checked = true;
+    }
+  }
+
+  hydrateSavedAdminFields();
+
+  rememberAdminCheck?.addEventListener('change', () => {
+    if (!rememberAdminCheck.checked) {
+      clearSavedAdminCredentials();
+    }
+  });
 
   function setPasswordVisibility(isVisible) {
     if (!adminPassInput || !toggleAdminPassBtn) return;
@@ -2079,6 +2139,7 @@ document.addEventListener('DOMContentLoaded', () => {
       openUploadModal();
       return;
     }
+    hydrateSavedAdminFields();
     setPasswordVisibility(false);
     adminLoginError.hidden = true;
     adminLoginModal.hidden = false;
@@ -2133,9 +2194,23 @@ document.addEventListener('DOMContentLoaded', () => {
         return;
       }
 
+      if (rememberAdminCheck?.checked) {
+        saveAdminCredentials(email, password);
+        if (window.PasswordCredential && navigator.credentials?.store) {
+          try {
+            const cred = new window.PasswordCredential({ id: email, password });
+            await navigator.credentials.store(cred);
+          } catch {
+            // El navegador gestiona su propio autocompletado estándar
+          }
+        }
+      } else {
+        clearSavedAdminCredentials();
+        if (adminPassInput) adminPassInput.value = '';
+      }
+
       state.isAdmin = true;
       updateAdminUI();
-      adminLoginForm.reset();
       setPasswordVisibility(false);
       adminLoginError.hidden = true;
       closeAdminLoginModal();
@@ -2225,6 +2300,8 @@ document.addEventListener('DOMContentLoaded', () => {
     if (uploadModalEyebrow) uploadModalEyebrow.textContent = 'Catálogo Joyería Sagrado';
     if (uploadModalTitle) uploadModalTitle.textContent = 'Añadir Nueva Pieza';
     if (uploadSubmitSpan) uploadSubmitSpan.textContent = 'Publicar en el catálogo';
+    const matSelect = document.getElementById('uploadMaterial');
+    if (matSelect) matSelect.value = 'Plata 950';
     const dispInput = document.getElementById('uploadDisponible');
     if (dispInput) dispInput.value = 'Disponible · Estuche de presentación + tarjeta dedicada';
     renderUploadCategoryOptions();
@@ -2279,7 +2356,8 @@ document.addEventListener('DOMContentLoaded', () => {
       catSelect.value = product.categoria;
     }
 
-    document.getElementById('uploadMaterial').value = product.material || '';
+    const isGold18k = /oro|18\s*k/i.test(String(product.material || ''));
+    document.getElementById('uploadMaterial').value = isGold18k ? 'Oro 18K' : 'Plata 950';
     const dispInput = document.getElementById('uploadDisponible');
     if (dispInput) dispInput.value = product.disponible || '';
     document.getElementById('uploadDesc').value = product.descripcion || '';
@@ -2443,7 +2521,8 @@ document.addEventListener('DOMContentLoaded', () => {
     const nombre = document.getElementById('uploadName').value.trim();
     const tipo = document.getElementById('uploadTipo')?.value || 'Anillos';
     const categoria = document.getElementById('uploadCategory').value;
-    const material = document.getElementById('uploadMaterial').value.trim() || 'Plata Ley 950';
+    const material =
+      document.getElementById('uploadMaterial').value === 'Oro 18K' ? 'Oro 18K' : 'Plata 950';
     const disponible =
       document.getElementById('uploadDisponible')?.value.trim() ||
       'Disponible · Estuche de presentación + tarjeta dedicada';

@@ -48,7 +48,7 @@ create table if not exists public.productos (
   categoria text not null default 'Promesa & Solitarios',
   tipo text not null default 'Anillos',
   coleccion text not null default 'Promesa & Solitarios',
-  material text not null default 'Plata Ley 925',
+  material text not null default 'Plata 950',
   descripcion text not null default '',
   imagen_url text not null default '',
   disponible text not null default 'Disponible · Estuche y tarjeta dedicada',
