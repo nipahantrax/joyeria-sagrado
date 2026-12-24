@@ -15,7 +15,7 @@ stable
 security definer
 set search_path = public
 as $$
-  select coalesce(lower(auth.jwt() ->> 'email'), '') = lower('CORREO_ADMIN_AQUI@gmail.com');
+  select coalesce(lower(auth.jwt() ->> 'email'), '') = lower('joyeriasagradobolivia@gmail.com');
 $$;
 
 -- 2. Tabla de categorías del catálogo

@@ -11,13 +11,13 @@ const CONFIG = {
   WHATSAPP_NUMBER: '59163950164',
   WHATSAPP_DISPLAY: '+591 639 50164',
 
-  // Proyecto Supabase de Joyería Sagrado (pendiente de vincular al nuevo proyecto)
-  SUPABASE_URL: '',
-  SUPABASE_PUBLISHABLE_KEY: '',
+  // Proyecto Supabase de Joyería Sagrado (llave pública Publishable protegida por RLS + Auth)
+  SUPABASE_URL: 'https://aibdetrobyqxundprkuj.supabase.co',
+  SUPABASE_PUBLISHABLE_KEY: 'sb_publishable_gANrNCw_xb_j-JsXBawVvQ_jJMy_wOE',
   SUPABASE_BUCKET: 'catalogo-joyas',
 
   // Correo oficial autorizado en RLS para Joyería Sagrado
-  ADMIN_EMAIL: '',
+  ADMIN_EMAIL: 'joyeriasagradobolivia@gmail.com',
 };
 
 const supabaseClient =
