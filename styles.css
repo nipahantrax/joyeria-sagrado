@@ -653,8 +653,8 @@ button {
 
 .pillars-ribbon-grid {
   display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 1rem;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0.9rem;
 }
 
 .occasion-card {
@@ -1514,7 +1514,7 @@ button {
 
 .product-media {
   position: relative;
-  aspect-ratio: 3 / 4;
+  aspect-ratio: 1 / 1;
   overflow: hidden;
   background: var(--bg-champagne-soft);
 }
@@ -2736,7 +2736,8 @@ button {
 
 .modal-media {
   background: var(--bg-champagne-soft);
-  min-height: 350px;
+  aspect-ratio: 1 / 1;
+  min-height: 320px;
   max-height: 540px;
 }
 
@@ -3134,7 +3135,8 @@ button {
 
 .bag-item img {
   width: 64px;
-  height: 80px;
+  height: 64px;
+  aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 8px;
 }

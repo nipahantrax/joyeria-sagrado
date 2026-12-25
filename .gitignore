@@ -3,6 +3,12 @@
 .agents
 skills-lock.json
 catalogo real/
+catalogo-fuente/
+scripts/raw/
+scripts/debug/
+scripts/output_webp/
+scripts/manifest_raw.json
+*.pdf
 *.mp4
 *.zip
 *.jfif
