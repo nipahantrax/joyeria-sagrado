@@ -1647,6 +1647,12 @@ button {
   margin-bottom: 1rem;
 }
 
+.product-code {
+  font-weight: 600;
+  color: var(--text-main);
+  font-variant-numeric: tabular-nums;
+}
+
 .product-footer {
   margin-top: auto;
   padding-top: 0.8rem;
@@ -1657,11 +1663,34 @@ button {
   gap: 0.5rem;
 }
 
-.product-price {
-  font-weight: 500;
-  font-size: 0.78rem;
-  color: var(--text-muted);
+.product-wa-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.38rem;
+  padding: 0.42rem 0.78rem;
+  border-radius: 999px;
+  background: var(--onyx-gradient);
+  color: #FFFFFF;
+  border: 1px solid rgba(232, 150, 161, 0.48);
+  font-size: 0.76rem;
+  font-weight: 600;
+  line-height: 1;
   white-space: nowrap;
+  transition: transform 160ms var(--ease-out), background 180ms ease, border-color 180ms ease, box-shadow 180ms ease;
+}
+
+.product-wa-btn svg {
+  color: #25D366;
+  flex-shrink: 0;
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .product-wa-btn:hover {
+    background: var(--rose-gradient);
+    border-color: transparent;
+    box-shadow: 0 6px 16px rgba(178, 75, 92, 0.28);
+    transform: translateY(-1px);
+  }
 }
 
 .product-explore {
@@ -3714,8 +3743,19 @@ button {
 
   .product-footer {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0.3rem;
+    align-items: stretch;
+    gap: 0.42rem;
+  }
+
+  .product-wa-btn {
+    width: 100%;
+    justify-content: center;
+    padding: 0.5rem 0.65rem;
+  }
+
+  .product-explore {
+    text-align: center;
+    font-size: 0.74rem;
   }
 }
 

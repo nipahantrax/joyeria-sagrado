@@ -10,6 +10,7 @@ const CONFIG = {
   // Número oficial de WhatsApp en Bolivia (sin '+' ni espacios)
   WHATSAPP_NUMBER: '59163950164',
   WHATSAPP_DISPLAY: '+591 639 50164',
+  PUBLIC_CATALOG_URL: 'https://joyeria-sagrado-bo.vercel.app',
 
   // Proyecto Supabase de Joyería Sagrado (llave pública Publishable protegida por RLS + Auth)
   SUPABASE_URL: 'https://aibdetrobyqxundprkuj.supabase.co',
@@ -260,12 +261,12 @@ const FALLBACK_PRODUCTS = [
   },
   {
     "id": "JS-021",
-    "nombre": "Anillo Compromiso Halo Zafiro Nocturno",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Anillo Halo Floral Piedra Negra Ónix",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Anillo de compromiso en Plata 950 con piedra oval azul profundo rodeada por una orla floral de circonias blancas. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Elegante anillo en Plata 950 con piedra oval negra tipo ónix rodeada por un halo floral de circonias blancas brillantes. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-021.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -458,56 +459,56 @@ const FALLBACK_PRODUCTS = [
   },
   {
     "id": "JS-039",
-    "nombre": "Solitario Compromiso Amatista & Brazo Pavé",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Solitario Amatista Lila & Brazo Pavé",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Anillo de compromiso con gema central lila luminosa en garras altas y aro tapizado de circonias blancas. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo fino en Plata 950 con gema protagonista amatista lila luminosa en garras altas y aro tapizado de circonias blancas. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-039.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-040",
-    "nombre": "Solitario Seis Garras Gema Nocturna",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Solitario Seis Garras Esmeralda Oscura & Pavé",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Anillo de compromiso en Plata 950 con piedra redonda negra intensa en corona de seis garras y hombros con circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo en Plata 950 con piedra redonda verde esmeralda oscura intensa en corona de seis garras y hombros con circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-040.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-041",
-    "nombre": "Solitario Seis Garras Violeta Real",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Solitario Seis Garras Amatista Violeta",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Clásico anillo de compromiso en Plata 950 con gema central violeta amatista en seis garras y carril lateral brillante. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo clásico en Plata 950 con gema central violeta amatista en seis garras y carril lateral de circonias brillantes. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-041.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-042",
-    "nombre": "Anillo Compromiso Envolvente Celeste Topacio",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Anillo Envolvente Topacio Celeste & Circonias",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Diseño bypass en Plata 950 que abraza una gema redonda celeste cristalina con brazos curvos de circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Diseño bypass en Plata 950 que abraza una gema protagonista topacio celeste cristalina con brazos curvos de circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-042.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-043",
-    "nombre": "Anillo Compromiso Ópalo Blanco & Hojas",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Anillo Ópalo Natural & Hojas Brillantes",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Delicado solitario en Plata 950 con piedra central blanco opalescente en seis garras y tallo orgánico de hojitas brillantes. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Delicado anillo en Plata 950 con piedra central de ópalo blanco iridiscente en seis garras y tallo orgánico de hojitas con circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-043.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -518,18 +519,18 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "Minimalista anillo de compromiso en acabado oro pulido cuyos brazos curvos sostienen una gema corte rectangular cristalina. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Minimalista anillo de compromiso en acabado oro pulido cuyos brazos curvos sostienen una circonia corte rectangular transparente. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-044.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-045",
-    "nombre": "Anillo Compromiso Violeta Lazos Cruzados",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Anillo Amatista Violeta Lazos Cruzados",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Gema redonda violeta profundo elevada en cuatro garras sobre banda entrelazada con hilera de circonias en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Gema redonda amatista violeta profundo elevada en cuatro garras sobre banda entrelazada con hilera de circonias en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-045.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -573,7 +574,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Bolivianita",
     "material": "Plata 950",
-    "descripcion": "Elegante Bolivianita rectangular de tonos lavanda suaves montada en cuatro garras sobre banda fina de micro-circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Elegante Bolivianita rectangular bicolor de tonos lavanda y ámbar suaves montada en cuatro garras sobre banda de micro-circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-049.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -617,7 +618,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Intensa gema redonda azul zafiro escoltada por hombros tallados con circonias blancas en Plata 950 pulida. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Modelo individual presentado en la foto en sus 2 variantes de piedra juntas (zafiro azul intenso y circonia blanca), con hombros calados brillantes. Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-053.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -628,7 +629,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Diseño tipo tiara en V cubierto de circonias que realza una luminosa piedra redonda tono lavanda amatista. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Diseño individual tipo tiara en V con gema lavanda amatista, mostrado en la foto en sus 2 variantes de acabado juntas (Plata 950 y Oro 18K). Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-054.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -639,7 +640,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Romántica gema corte corazón en verde esmeralda profundo sobre aro de Plata 950 con hombros grabados artesanales. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo individual corte corazón con hombros grabados, mostrado en la foto en sus 2 variantes de piedra juntas (verde esmeralda profundo y circonia blanca). Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-055.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -650,7 +651,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Piedra central violeta amatista flanqueada por circonias brillantes y eslabones infinitos en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Modelo individual con brazos infinito y escoltas brillantes, presentado en la foto en sus 2 variantes de color juntas (amatista violeta y circonia blanca). Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-056.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -661,18 +662,18 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Gema corte pera en verde esmeralda intenso coronada por un arco superior de circonias blancas sobre Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo individual corte lágrima con corona superior de circonias, mostrado en la foto en sus 2 variantes de color juntas (verde esmeralda y circonia blanca). Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-057.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-058",
-    "nombre": "Anillo Trenza Infinita con Gema Brillante",
+    "nombre": "Anillo Trenza Infinita Ónix Negro & Circonia",
     "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Aro trenzado con circonias engastadas en hojas laterales que realzan la piedra central en acabado platinado. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Modelo individual de aro trenzado con hojas brillantes, mostrado en la foto en sus 2 variantes de piedra juntas (circonia blanca y piedra negra ónix). Se elabora a pedido por unidad en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-058.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -683,7 +684,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "El ícono eterno de compromiso: banda fina media caña en acabado oro espejo y circón brillante en seis garras. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "El ícono eterno de compromiso: banda fina media caña en acabado oro espejo y circonia blanca brillante en seis garras. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-059.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -694,7 +695,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Diseño limpio y luminoso en Plata 950 pulido espejo con piedra central talla brillante elevada en cuatro garras. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Diseño limpio y luminoso en Plata 950 pulido espejo con piedra central blanca talla brillante elevada en cuatro garras. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-060.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -705,7 +706,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "Anillo de compromiso en tono oro cálido con brazos que se estilizan hacia una corona clásica de seis garras. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo de compromiso en tono oro cálido con brazos estilizados hacia una corona clásica de seis garras con circonia blanca. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-061.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -716,18 +717,18 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Piedra brillante de gran presencia montada en seis garras sobre aro anatómico de pulido espejo en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Circonia blanca brillante de gran presencia montada en seis garras sobre aro anatómico de pulido espejo en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-062.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-063",
-    "nombre": "Solitario Zafiro Oscuro Carril de Circonias",
-    "categoria": "Anillos de Compromiso",
+    "nombre": "Solitario Piedra Negra Ónix & Carril de Circonias",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de Compromiso",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Elegante piedra central azul noche en seis garras acompañada por carril de circonias sobre banda de Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Elegante piedra protagonista negra tipo ónix en seis garras acompañada por carril de circonias sobre banda de Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-063.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -738,7 +739,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Luminoso solitario central sostenido por hombros divididos entrelazados con micro-circonias en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Luminoso solitario blanco central sostenido por hombros divididos entrelazados con micro-circonias en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-064.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -749,7 +750,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Anillo de promesa y compromiso con símbolo infinito frontal bajo la gema central y doble hilera de circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo de compromiso con circonia blanca central, símbolo infinito frontal bajo la corona y doble hilera de circonias. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-065.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -760,18 +761,18 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "Montura catedral estilizada en acabado oro cálido que eleva la gema brillante para maximizar la entrada de luz. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Montura catedral estilizada en acabado oro cálido que eleva la circonia blanca brillante para maximizar la entrada de luz. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-066.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-067",
-    "nombre": "Anillo Doble Corazón con Rubíes Rosados",
-    "categoria": "Anillos de 15 Años y Promoción",
+    "nombre": "Anillo Corazón Espejo & Rubíes Rosados",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de 15 Años y Promoción",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Juvenil diseño de corazón pulido espejo abrazado por una medialuna de gemas rosadas brillantes. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Delicado diseño en Plata 950 con corazón pulido espejo abrazado por una medialuna de gemas rojo-rosadas tipo rubí. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-067.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -815,7 +816,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "Majestuoso anillo trilogía en acabado oro con gema central de gran destello, dos piedras escolta y hombros pavé. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Majestuoso anillo de compromiso trilogía en acabado oro con circonia blanca central, dos escoltas transparentes y hombros pavé. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-071.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -826,7 +827,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Oro 18K",
-    "descripcion": "Gema oval cristalina envuelta por brazos diagonales asimétricos con circonias engastadas sobre acabado oro cálido. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Gema oval blanca cristalina envuelta por brazos diagonales asimétricos con circonias engastadas sobre acabado oro cálido. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-072.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -865,12 +866,12 @@ const FALLBACK_PRODUCTS = [
   },
   {
     "id": "JS-076",
-    "nombre": "Anillo Escudo Hexagonal Piedra Negra Natural",
+    "nombre": "Anillo Piedra Negra Ónix Corte Ataúd",
     "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
     "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Anillo de carácter contemporáneo en Plata 950 con piedra negra natural en corte hexagonal alargado y hombros dobles. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Anillo contemporáneo en Plata 950 con piedra negra natural ónix en corte ataúd hexagonal alargado y hombros dobles. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-076.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -914,18 +915,18 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Delicado solitario cristalino de corte brillante acompañado por finos puntos de luz sobre banda estilizada. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Delicado solitario transparente de corte brillante acompañado por finos puntos de luz sobre banda estilizada en Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-080.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
   {
     "id": "JS-081",
-    "nombre": "Anillo Princesa Corona Rubí & Circonias",
-    "categoria": "Anillos de 15 Años y Promoción",
+    "nombre": "Anillo Rubí Rojo Oval & Galería Calada",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de 15 Años y Promoción",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Femenino diseño tipo corona con gema central rojo rubí sobre base calada de circonias ideal para 15 años o promesa. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Femenino anillo en Plata 950 con gema protagonista oval rojo rubí sobre galería calada de circonias blancas. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-081.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -936,7 +937,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Bolivianita",
     "material": "Plata 950",
-    "descripcion": "Sutil Bolivianita natural en talla pera montada con circonias laterales sobre banda ligera de Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Sutil Bolivianita natural bicolor en talla gota montada con circonias laterales sobre banda ligera de Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-082.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -947,7 +948,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos con Bolivianita",
     "material": "Plata 950",
-    "descripcion": "Bolivianita redonda de gran luminosidad y matices rosados-lilas con hombros tapizados en circonias blancas. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Bolivianita natural de matices lilas y miel luminosos con hombros tapizados en circonias blancas sobre Plata 950. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-083.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -964,12 +965,12 @@ const FALLBACK_PRODUCTS = [
   },
   {
     "id": "JS-085",
-    "nombre": "Anillo Minimalista Punto Rosa & Destellos",
-    "categoria": "Anillos de 15 Años y Promoción",
+    "nombre": "Anillo Minimalista Piedra Rosa & Destellos",
+    "categoria": "Anillos con Piedras Preciosas",
     "tipo": "Anillos",
-    "coleccion": "Anillos de 15 Años y Promoción",
+    "coleccion": "Anillos con Piedras Preciosas",
     "material": "Plata 950",
-    "descripcion": "Banda fina y juvenil con delicada gema central rosada y micro-circonias laterales para regalo de 15 años o promesa. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Banda fina en Plata 950 cuya protagonista central es una delicada piedra rosa engastada con micro-circonias laterales. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-085.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -1013,7 +1014,7 @@ const FALLBACK_PRODUCTS = [
     "tipo": "Anillos",
     "coleccion": "Anillos de Compromiso",
     "material": "Plata 950",
-    "descripcion": "Diseño minimalista de bandas finas cruzadas con circón central brillante, perfecto para promesa o uso cotidiano. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
+    "descripcion": "Diseño minimalista de bandas finas cruzadas con circonias blancas transparentes, ideal para compromiso o promesa. Se elabora a pedido en Oro 18K y Plata 950, con talla personalizada.",
     "imagen_url": "https://aibdetrobyqxundprkuj.supabase.co/storage/v1/object/public/catalogo-joyas/productos/js-089.webp",
     "disponible": "A pedido en Oro 18K y Plata 950 · Estuche + tarjeta dedicada"
   },
@@ -1174,6 +1175,7 @@ const state = {
   activeCategory: 'Todos',
   searchQuery: '',
   selectedProduct: null,
+  deepLinkHandled: false,
   bag: loadBagFromStorage(),
   heroIndex: 0,
   testimonialIndex: 0,
@@ -1542,6 +1544,67 @@ function buildWhatsAppUrl(message) {
   return `https://wa.me/${cleanPhone}?text=${encodeURIComponent(message)}`;
 }
 
+function resolveDirectImageUrl(rawUrl) {
+  const clean = String(rawUrl || '').trim();
+  if (!clean) return FALLBACK_PRODUCTS[0].imagen_url;
+  if (/^https?:\/\//i.test(clean)) return clean;
+  return `${CONFIG.PUBLIC_CATALOG_URL}/${clean.replace(/^\/+/, '')}`;
+}
+
+function buildProductWhatsAppMessage(product) {
+  const codigo = String(product?.id || '').trim();
+  const nombre = String(product?.nombre || 'Pieza Joyería Sagrado').trim();
+  const categoria = String(product?.categoria || 'Catálogo Oficial').trim();
+  const imagenUrl = resolveDirectImageUrl(product?.imagen_url);
+  const catalogDeepLink = `${CONFIG.PUBLIC_CATALOG_URL}/?joya=${encodeURIComponent(codigo)}`;
+
+  return [
+    'Hola Joyería Sagrado, quiero cotizar esta joya:',
+    '',
+    `*Modelo:* ${nombre} (${codigo})`,
+    `*Categoría:* ${categoria}`,
+    `*Ver foto:* ${imagenUrl}`,
+    `*Ver en catálogo:* ${catalogDeepLink}`,
+    '',
+    '¿Me pueden confirmar el precio en Oro 18K y Plata 950?',
+  ].join('\n');
+}
+
+function buildProductWhatsAppUrl(product) {
+  return buildWhatsAppUrl(buildProductWhatsAppMessage(product));
+}
+
+function getRequestedJoyaCode() {
+  try {
+    const raw = new URLSearchParams(window.location.search).get('joya');
+    return raw ? raw.trim() : '';
+  } catch {
+    return '';
+  }
+}
+
+function tryOpenDeepLinkedProduct() {
+  if (state.deepLinkHandled) return false;
+  const requested = getRequestedJoyaCode();
+  if (!requested) {
+    state.deepLinkHandled = true;
+    return false;
+  }
+  const targetLower = requested.toLowerCase();
+  const match = state.products.find(
+    (p) => String(p.id || '').trim().toLowerCase() === targetLower
+  );
+  if (!match) return false;
+
+  state.deepLinkHandled = true;
+  const catalogEl = document.getElementById('catalogo');
+  if (catalogEl) {
+    catalogEl.scrollIntoView({ behavior: 'instant', block: 'start' });
+  }
+  openProductModal(match.id);
+  return true;
+}
+
 async function loadCategoriesFromSupabase() {
   if (!supabaseClient) return;
   try {
@@ -1587,6 +1650,13 @@ async function loadCatalogFromSupabase() {
       renderCatalog();
       renderUploadCategoryOptions();
       renderCategoryManagerList();
+
+      const modalEl = document.getElementById('productModal');
+      if (state.selectedProduct && modalEl && !modalEl.hidden) {
+        openProductModal(state.selectedProduct.id);
+      } else if (!state.deepLinkHandled) {
+        tryOpenDeepLinkedProduct();
+      }
     }
   } catch (err) {
     console.warn('No se pudo conectar a Supabase; usando catálogo local de respaldo:', err?.message || err);
@@ -1769,6 +1839,7 @@ function getFilteredProducts() {
 
     const matchesQuery =
       !query ||
+      String(p.id || '').toLowerCase().includes(query) ||
       p.nombre.toLowerCase().includes(query) ||
       p.material.toLowerCase().includes(query) ||
       cat.includes(query) ||
@@ -1833,8 +1904,9 @@ function renderCatalog() {
       const safeCat = escapeHtml(p.categoria);
       const safeMat = escapeHtml(p.material);
       const safeImg = escapeHtml(p.imagen_url);
+      const safeWaUrl = escapeHtml(buildProductWhatsAppUrl(p));
       return `
-      <article class="product-card" data-product-id="${safeId}" tabindex="0" role="button" aria-label="Ver detalles de ${safeName}">
+      <article class="product-card" data-product-id="${safeId}" tabindex="0" aria-label="Ver detalles de ${safeName} (${safeId})">
         <div class="product-media">
           <img src="${safeImg}" alt="${safeName}" loading="lazy" onerror="this.onerror=null;this.src='assets/packaging-sagrado.jpg';" />
           <span class="product-badge">${safeCol}</span>
@@ -1857,10 +1929,22 @@ function renderCatalog() {
         <div class="product-info">
           <span class="product-cat">${safeCat}</span>
           <h3 class="product-name">${safeName}</h3>
-          <p class="product-material">${safeMat}</p>
+          <p class="product-material">${safeMat} · <span class="product-code">${safeId}</span></p>
           <div class="product-footer">
-            <span class="product-price">Consultar</span>
-            <span class="product-explore">Ver detalle</span>
+            <a
+              href="${safeWaUrl}"
+              class="product-wa-btn"
+              data-card-wa="${safeId}"
+              target="_blank"
+              rel="noopener"
+              aria-label="Cotizar ${safeName} (${safeId}) por WhatsApp"
+            >
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91C21.95 6.45 17.5 2 12.04 2zm5.82 14.12c-.25.7-1.44 1.34-1.99 1.42-.51.08-1.15.11-1.86-.12-.43-.14-.98-.32-1.69-.63-2.97-1.28-4.91-4.27-5.06-4.47-.15-.2-1.21-1.61-1.21-3.07 0-1.46.76-2.18 1.03-2.48.27-.3.59-.37.79-.37.2 0 .4 0 .57.01.18.01.43-.07.67.51.25.6.85 2.07.92 2.22.07.15.12.33.02.53-.1.2-.15.33-.3.5-.15.18-.31.4-.44.54-.15.15-.3.31-.13.61.17.3.76 1.25 1.63 2.02 1.12 1 2.06 1.31 2.36 1.46.3.15.47.12.64-.08.17-.2.74-.86.94-1.16.2-.3.4-.25.67-.15.27.1 1.73.82 2.02.97.3.15.5.22.57.34.08.13.08.73-.17 1.43z" />
+              </svg>
+              <span>Cotizar</span>
+            </a>
+            <span class="product-explore">Ver ficha</span>
           </div>
         </div>
       </article>
@@ -1875,22 +1959,18 @@ function renderCatalog() {
 function refreshModalWhatsAppLink() {
   const product = state.selectedProduct;
   if (!product) return;
-  const occasionSelect = document.getElementById('modalOccasionSelect');
-  const occasion = occasionSelect ? occasionSelect.value : 'Promesa / Regalo';
-
-  const waMessage = [
-    `Hola Joyería Sagrado, me interesa consultar disponibilidad y detalle de esta pieza:`,
-    `• Pieza: ${product.nombre}`,
-    `• Material: ${product.material}`,
-    `• Ocasión para tarjeta: ${occasion}`,
-    `• Código: ${product.id}`,
-  ].join('\n');
-
-  document.getElementById('modalWhatsappBtn').href = buildWhatsAppUrl(waMessage);
+  const waBtn = document.getElementById('modalWhatsappBtn');
+  if (waBtn) {
+    waBtn.href = buildProductWhatsAppUrl(product);
+  }
 }
 
 function openProductModal(productId) {
-  const product = state.products.find((p) => p.id === productId);
+  const targetLower = String(productId || '').trim().toLowerCase();
+  if (!targetLower) return;
+  const product = state.products.find(
+    (p) => String(p.id || '').trim().toLowerCase() === targetLower
+  );
   if (!product) return;
 
   state.selectedProduct = product;
@@ -1906,6 +1986,8 @@ function openProductModal(productId) {
   document.getElementById('modalEyebrow').textContent = product.coleccion;
   document.getElementById('modalTitle').textContent = product.nombre;
   document.getElementById('modalDesc').textContent = product.descripcion;
+  const modalCodeEl = document.getElementById('modalCode');
+  if (modalCodeEl) modalCodeEl.textContent = product.id;
   document.getElementById('modalMaterial').textContent = product.material;
   document.getElementById('modalCategory').textContent = product.categoria;
   document.getElementById('modalAvailability').textContent = product.disponible;
@@ -2037,13 +2119,22 @@ function updateBagUI(animateBadge) {
     })
     .join('');
 
-  const lines = state.bag.map(
-    (i) => `• ${i.nombre} (${i.id}) ×${i.qty}`
-  );
-  const summaryMsg = [
-    'Hola Joyería Sagrado, deseo consultar disponibilidad, tallas y cotización de estas piezas:',
-    ...lines,
-  ].join('\n');
+  let summaryMsg = '';
+  if (state.bag.length === 1 && state.bag[0].qty === 1) {
+    const fullProd =
+      state.products.find((p) => p.id === state.bag[0].id) || state.bag[0];
+    summaryMsg = buildProductWhatsAppMessage(fullProd);
+  } else {
+    const lines = state.bag.map((i) => {
+      const imgUrl = resolveDirectImageUrl(i.imagen_url);
+      return `• *${i.nombre}* (${i.id}) ×${i.qty}\n  Foto: ${imgUrl}`;
+    });
+    summaryMsg = [
+      'Hola Joyería Sagrado, quiero cotizar estas joyas en Oro 18K y Plata 950:',
+      '',
+      ...lines,
+    ].join('\n');
+  }
 
   waBtn.href = buildWhatsAppUrl(summaryMsg);
 }
@@ -2355,7 +2446,7 @@ if ('scrollRestoration' in history) {
 }
 
 document.addEventListener('DOMContentLoaded', () => {
-  if (!window.location.hash) {
+  if (!window.location.hash && !getRequestedJoyaCode()) {
     window.scrollTo({ top: 0, behavior: 'instant' });
   }
 
@@ -2370,6 +2461,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initV2Showcase();
   initTestimonials();
   initScrollReveal();
+  tryOpenDeepLinkedProduct();
   loadCatalogFromSupabase();
   loadCategoriesFromSupabase();
   initSupabaseAuth();
@@ -2822,8 +2914,14 @@ document.addEventListener('DOMContentLoaded', () => {
     }
   }
 
-  // Clic en tarjetas de producto o acciones Admin (editar / eliminar cualquier pieza)
+  // Clic en tarjetas de producto, botón WhatsApp de tarjeta o acciones Admin
   document.addEventListener('click', async (e) => {
+    const cardWaBtn = e.target.closest('[data-card-wa]');
+    if (cardWaBtn) {
+      e.stopPropagation();
+      return;
+    }
+
     const editBtn = e.target.closest('[data-edit-product]');
     if (editBtn) {
       e.stopPropagation();
@@ -2846,6 +2944,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
   document.addEventListener('keydown', (e) => {
     if (e.key === 'Enter') {
+      if (e.target.closest('[data-card-wa], a, button, input, select, textarea')) return;
       const card = e.target.closest('[data-product-id]');
       if (card) openProductModal(card.dataset.productId);
     }

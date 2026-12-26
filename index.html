@@ -12,7 +12,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=20261224a" />
+  <link rel="stylesheet" href="styles.css?v=20261226a" />
 </head>
 <body>
   <!-- =====================================================================
@@ -816,11 +816,15 @@
 
         <dl class="modal-specs">
           <div class="spec-row">
+            <dt>Código:</dt>
+            <dd id="modalCode">—</dd>
+          </div>
+          <div class="spec-row">
             <dt>Material:</dt>
             <dd id="modalMaterial">—</dd>
           </div>
           <div class="spec-row">
-            <dt>Colección:</dt>
+            <dt>Categoría:</dt>
             <dd id="modalCategory">—</dd>
           </div>
           <div class="spec-row">
@@ -829,20 +833,9 @@
           </div>
         </dl>
 
-        <div class="occasion-picker">
-          <label for="modalOccasionSelect">Ocasión para tu tarjeta de regalo:</label>
-          <select id="modalOccasionSelect">
-            <option value="Promesa / Pareja">Promesa / Pareja</option>
-            <option value="Graduación / Logro">Graduación / Logro</option>
-            <option value="Aniversario">Aniversario</option>
-            <option value="Cumpleaños / Regalo especial">Cumpleaños / Regalo especial</option>
-            <option value="Para mí">Para mí</option>
-          </select>
-        </div>
-
         <div class="modal-actions">
           <a href="#" class="btn-primary" id="modalWhatsappBtn" target="_blank" rel="noopener">
-            <span>Consultar disponibilidad por WhatsApp</span>
+            <span>Cotizar esta joya por WhatsApp</span>
           </a>
           <button type="button" class="btn-secondary" id="modalAddBagBtn">
             Añadir a mi selección
@@ -1109,6 +1102,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="app.js?v=20261224a"></script>
+  <script src="app.js?v=20261226a"></script>
 </body>
 </html>
