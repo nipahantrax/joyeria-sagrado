@@ -1690,15 +1690,25 @@ async function initSupabaseAuth() {
    5. RENDERIZADO DEL CATÁLOGO Y MODO ADMIN
    ============================================================================ */
 function updateAdminUI() {
+  const adminToolbar = document.getElementById('adminToolbar');
+  const headerAdminBtn = document.getElementById('headerAdminUploadBtn');
+  const mobileAdminBtn = document.getElementById('mobileAdminAccessBtn');
   const uploadBtn = document.getElementById('openUploadModalBtn');
   const categoryBtn = document.getElementById('openCategoryModalBtn');
   const logoutBtn = document.getElementById('adminLogoutBtn');
   const loginTrigger = document.getElementById('openAdminLoginBtn');
+
+  document.body.classList.toggle('is-admin-mode', state.isAdmin);
+  if (adminToolbar) adminToolbar.hidden = !state.isAdmin;
+  if (headerAdminBtn) headerAdminBtn.hidden = !state.isAdmin;
   if (uploadBtn) uploadBtn.hidden = !state.isAdmin;
   if (categoryBtn) categoryBtn.hidden = !state.isAdmin;
   if (logoutBtn) logoutBtn.hidden = !state.isAdmin;
   if (loginTrigger) {
     loginTrigger.textContent = state.isAdmin ? 'Admin activo (subir piezas)' : 'Acceso Admin';
+  }
+  if (mobileAdminBtn) {
+    mobileAdminBtn.textContent = state.isAdmin ? '✦ Cuenta Maestra · Subir joya' : 'Acceso Admin';
   }
   renderUploadCategoryOptions();
   renderCategoryManagerList();
@@ -2658,6 +2668,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderCategoryManagerList();
     updateModalSlugPreview();
     categoryModal.hidden = false;
+    categoryModal.querySelector('.modal-card')?.scrollTo(0, 0);
     categoryModal.setAttribute('aria-hidden', 'false');
     requestAnimationFrame(() => categoryModal.classList.add('is-open'));
     document.body.style.overflow = 'hidden';
@@ -3049,6 +3060,7 @@ document.addEventListener('DOMContentLoaded', () => {
     setPasswordVisibility(false);
     adminLoginError.hidden = true;
     adminLoginModal.hidden = false;
+    adminLoginModal.querySelector('.modal-card')?.scrollTo(0, 0);
     adminLoginModal.setAttribute('aria-hidden', 'false');
     requestAnimationFrame(() => adminLoginModal.classList.add('is-open'));
     document.body.style.overflow = 'hidden';
@@ -3066,6 +3078,11 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.getElementById('openAdminLoginBtn').addEventListener('click', openAdminLoginModal);
+  document.getElementById('mobileAdminAccessBtn')?.addEventListener('click', () => {
+    mobileDrawer.hidden = true;
+    mobileBtn.setAttribute('aria-expanded', 'false');
+    openAdminLoginModal();
+  });
   document.getElementById('closeAdminLoginBtn').addEventListener('click', closeAdminLoginModal);
   adminLoginModal.addEventListener('click', (e) => {
     if (e.target.id === 'adminLoginModal') closeAdminLoginModal();
@@ -3157,6 +3174,9 @@ document.addEventListener('DOMContentLoaded', () => {
   const uploadForm = document.getElementById('uploadProductForm');
   const uploadModalEyebrow = document.getElementById('uploadModalEyebrow');
   const uploadModalTitle = document.getElementById('uploadModalTitle');
+  const uploadMobileEyebrow = document.getElementById('uploadMobileEyebrow');
+  const uploadMobileTitle = document.getElementById('uploadMobileTitle');
+  const uploadChangePill = document.getElementById('uploadChangePill');
   const uploadFileInput = document.getElementById('uploadImageFile');
   const uploadUrlInput = document.getElementById('uploadImageUrl');
   const uploadPreviewImg = document.getElementById('uploadPreviewImg');
@@ -3186,11 +3206,22 @@ document.addEventListener('DOMContentLoaded', () => {
       uploadPreviewImg.src = src;
       uploadPreviewImg.hidden = false;
       uploadPlaceholder.hidden = true;
+      if (uploadChangePill) uploadChangePill.hidden = false;
+      uploadDropzone?.classList.add('has-preview');
     } else {
       uploadPreviewImg.src = '';
       uploadPreviewImg.hidden = true;
       uploadPlaceholder.hidden = false;
+      if (uploadChangePill) uploadChangePill.hidden = true;
+      uploadDropzone?.classList.remove('has-preview');
     }
+  }
+
+  function setUploadHeadings(eyebrowText, titleText) {
+    if (uploadModalEyebrow) uploadModalEyebrow.textContent = eyebrowText;
+    if (uploadModalTitle) uploadModalTitle.textContent = titleText;
+    if (uploadMobileEyebrow) uploadMobileEyebrow.textContent = eyebrowText;
+    if (uploadMobileTitle) uploadMobileTitle.textContent = titleText;
   }
 
   function openUploadModal() {
@@ -3203,8 +3234,7 @@ document.addEventListener('DOMContentLoaded', () => {
     uploadForm.reset();
     clearPendingImage();
     setUploadPreview('');
-    if (uploadModalEyebrow) uploadModalEyebrow.textContent = 'Catálogo Joyería Sagrado';
-    if (uploadModalTitle) uploadModalTitle.textContent = 'Añadir Nueva Pieza';
+    setUploadHeadings('Catálogo Joyería Sagrado', 'Añadir Nueva Pieza');
     if (uploadSubmitSpan) uploadSubmitSpan.textContent = 'Publicar en el catálogo';
     const matSelect = document.getElementById('uploadMaterial');
     if (matSelect) matSelect.value = 'Plata 950';
@@ -3213,6 +3243,7 @@ document.addEventListener('DOMContentLoaded', () => {
     renderUploadCategoryOptions();
     if (inlineNewCatBox) inlineNewCatBox.hidden = true;
     uploadModal.hidden = false;
+    uploadModal.querySelector('.modal-card')?.scrollTo(0, 0);
     uploadModal.setAttribute('aria-hidden', 'false');
     requestAnimationFrame(() => uploadModal.classList.add('is-open'));
     document.body.style.overflow = 'hidden';
@@ -3232,8 +3263,7 @@ document.addEventListener('DOMContentLoaded', () => {
     clearPendingImage();
     uploadForm.reset();
 
-    if (uploadModalEyebrow) uploadModalEyebrow.textContent = `Editando · ${product.id}`;
-    if (uploadModalTitle) uploadModalTitle.textContent = 'Editar Pieza';
+    setUploadHeadings(`Editando · ${product.id}`, 'Editar Pieza');
     if (uploadSubmitSpan) uploadSubmitSpan.textContent = 'Guardar cambios';
 
     document.getElementById('uploadName').value = product.nombre || '';
@@ -3274,6 +3304,7 @@ document.addEventListener('DOMContentLoaded', () => {
 
     if (inlineNewCatBox) inlineNewCatBox.hidden = true;
     uploadModal.hidden = false;
+    uploadModal.querySelector('.modal-card')?.scrollTo(0, 0);
     uploadModal.setAttribute('aria-hidden', 'false');
     requestAnimationFrame(() => uploadModal.classList.add('is-open'));
     document.body.style.overflow = 'hidden';
@@ -3385,6 +3416,7 @@ document.addEventListener('DOMContentLoaded', () => {
   }
 
   document.getElementById('openUploadModalBtn').addEventListener('click', openUploadModal);
+  document.getElementById('headerAdminUploadBtn')?.addEventListener('click', openUploadModal);
   document.getElementById('closeUploadModalBtn').addEventListener('click', closeUploadModal);
   uploadModal.addEventListener('click', (e) => {
     if (e.target.id === 'uploadModal') closeUploadModal();

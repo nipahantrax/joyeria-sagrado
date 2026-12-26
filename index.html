@@ -2,7 +2,8 @@
 <html lang="es">
 <head>
   <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, interactive-widget=resizes-content" />
+  <meta name="theme-color" content="#FCF3F5" />
   <title>Joyería Sagrado | Joyas en Plata 950 y Oro 18K · Promesas, Bodas y Regalos</title>
   <meta name="description" content="Joyería Sagrado: anillos de promesa, compromiso, matrimonio, promoción, collares, cadenas, dijes, pulseras y taller a medida en Plata Ley 950 y Oro 18K en Bolivia." />
   <link rel="icon" type="image/svg+xml" href="assets/favicon-sagrado.svg" />
@@ -12,7 +13,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
 
-  <link rel="stylesheet" href="styles.css?v=20261226a" />
+  <link rel="stylesheet" href="styles.css?v=20261226b" />
 </head>
 <body>
   <!-- =====================================================================
@@ -38,6 +39,13 @@
       </nav>
 
       <div class="header-actions">
+        <button type="button" class="header-admin-pill" id="headerAdminUploadBtn" hidden aria-label="Subir nueva joya">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 5v14M5 12h14" />
+          </svg>
+          <span>Subir joya</span>
+        </button>
+
         <button type="button" class="icon-btn" id="openSearchBtn" aria-label="Buscar joyas">
           <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
             <circle cx="11" cy="11" r="7.5" />
@@ -71,6 +79,9 @@
         <a href="#proceso" class="mobile-nav-link">Cómo comprar</a>
         <a href="#contacto" class="mobile-nav-link">Contacto</a>
       </nav>
+      <div class="mobile-drawer-footer">
+        <button type="button" class="mobile-admin-btn" id="mobileAdminAccessBtn">Acceso Admin</button>
+      </div>
     </div>
 
     <!-- Barra de búsqueda rápida desplegable -->
@@ -380,6 +391,34 @@
     <section class="catalog-section section-pad" id="catalogo">
       <div class="container">
         <div class="catalog-top reveal">
+          <!-- Panel exclusivo de Cuenta Maestra / Administrador (100% responsivo en celular) -->
+          <div class="admin-toolbar" id="adminToolbar" hidden aria-label="Panel de Cuenta Maestra">
+            <div class="admin-toolbar-status">
+              <span class="admin-status-dot" aria-hidden="true"></span>
+              <div class="admin-status-copy">
+                <strong>Cuenta Maestra activa</strong>
+                <span>Sube nuevas joyas, edita tarjetas o administra categorías</span>
+              </div>
+            </div>
+            <div class="admin-toolbar-actions">
+              <button type="button" class="btn-admin-upload" id="openUploadModalBtn">
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+                <span>Subir joya</span>
+              </button>
+              <button type="button" class="btn-upload-trigger" id="openCategoryModalBtn">
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M4 6h16M4 12h10M4 18h6M19 15v6M16 18h6" />
+                </svg>
+                <span>Categorías</span>
+              </button>
+              <button type="button" class="btn-admin-logout" id="adminLogoutBtn" title="Cerrar sesión de administrador">
+                <span>Salir</span>
+              </button>
+            </div>
+          </div>
+
           <div class="catalog-header-row">
             <div>
               <span class="eyebrow">Colección curada</span>
@@ -387,21 +426,6 @@
             </div>
 
             <div class="catalog-quick-actions">
-              <button type="button" class="btn-upload-trigger" id="openCategoryModalBtn" hidden>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M4 6h16M4 12h10M4 18h6M19 15v6M16 18h6" />
-                </svg>
-                <span>Crear nueva categoría</span>
-              </button>
-              <button type="button" class="btn-upload-trigger" id="openUploadModalBtn" hidden>
-                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M12 5v14M5 12h14" />
-                </svg>
-                <span>Subir joya</span>
-              </button>
-              <button type="button" class="btn-admin-logout" id="adminLogoutBtn" hidden title="Cerrar sesión de administrador">
-                <span>Salir admin</span>
-              </button>
               <a href="https://wa.me/59163950164?text=Hola%20Joyer%C3%ADa%20Sagrado%2C%20quisiera%20asesor%C3%ADa%20para%20elegir%20una%20joya." class="btn-wa-direct" id="catalogWaDirectBtn" target="_blank" rel="noopener">
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                   <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z" />
@@ -884,10 +908,16 @@
     <div class="modal-card modal-card--upload">
       <button type="button" class="modal-close" id="closeUploadModalBtn" aria-label="Cerrar formulario">&times;</button>
 
+      <div class="upload-mobile-head">
+        <span class="modal-eyebrow" id="uploadMobileEyebrow">Catálogo Joyería Sagrado</span>
+        <h3 class="upload-mobile-title" id="uploadMobileTitle">Añadir Nueva Pieza</h3>
+      </div>
+
       <div class="upload-preview-pane">
         <label class="upload-dropzone" id="uploadDropzone" for="uploadImageFile">
           <input type="file" id="uploadImageFile" accept="image/jpeg,image/png,image/webp" hidden />
           <img id="uploadPreviewImg" src="" alt="Vista previa de la joya" hidden />
+          <span class="upload-change-pill" id="uploadChangePill" hidden>Cambiar foto</span>
           <div class="upload-placeholder" id="uploadPlaceholder">
             <span class="upload-icon" aria-hidden="true">
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
@@ -1102,6 +1132,6 @@
   </div>
 
   <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-  <script src="app.js?v=20261226a"></script>
+  <script src="app.js?v=20261226b"></script>
 </body>
 </html>
