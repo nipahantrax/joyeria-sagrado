@@ -2,6 +2,10 @@
 *.zip
 *.jfif
 *.webp
+*.pdf
 .vercel
 .agents
 catalogo real
+catalogo-fuente
+scripts
+supabase-joyeria-sagrado.sql
